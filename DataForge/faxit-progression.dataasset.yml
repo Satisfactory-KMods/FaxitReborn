@@ -6,7 +6,8 @@ assets:
   - path: mName
     value: Faxit Steel Foundation
   - path: mDescription
-    value: Establish first Faxit core, network wiring and dimensional disk using Tier 3 steel parts.
+    value: Establish first Faxit core, network wiring and dimensional disk using Tier
+      3 steel parts.
   - path: mIcon
     value: /KLib/Assets/Buildings/Faxit/UI/Icons/Icon_ConverterMk1.Icon_ConverterMk1
   - path: mPriority
@@ -50,14 +51,6 @@ assets:
     properties:
     - path: mNumInventorySlotsToUnlock
       value: 2
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -138,14 +131,6 @@ assets:
       value: Network
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -269,14 +254,6 @@ assets:
       value: Network
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -400,14 +377,6 @@ assets:
       value: Network
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -489,14 +458,6 @@ assets:
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_InputSolid.Recipe_CS_InputSolid_C
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Output_Solid.Recipe_CS_Output_Solid_C
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_2.Recipe_CS_Cable_2_C
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -606,7 +567,8 @@ assets:
   - path: mName
     value: Automated Delivery
   - path: mDescription
-    value: Unlock Faxit delivery building plus one manual-delivery slot and one queue slot.
+    value: Unlock Faxit delivery building plus one manual-delivery slot and one queue
+      slot.
   - path: mIcon
     value: /KLib/Assets/Buildings/Faxit/_Teleporter/Icon_Levelpad.Icon_Levelpad
   - path: mPriority
@@ -724,14 +686,6 @@ assets:
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Tower.Recipe_CS_Tower_C
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleStand_2.Recipe_CS_PoleStand_2_C
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_4.Recipe_CS_Cable_4_C
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -781,14 +735,6 @@ assets:
       value: Drive
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -837,14 +783,6 @@ assets:
       value: Drive
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -893,14 +831,6 @@ assets:
       value: Drive
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -957,7 +887,8 @@ assets:
   - path: mName
     value: Expanded Dimensional Storage
   - path: mDescription
-    value: Unlock a fifth drive slot. Depot routing and automatic sinking are licensed earlier, behind Solid Faxing.
+    value: Unlock a fifth drive slot. Depot routing and automatic sinking are licensed
+      earlier, behind Solid Faxing.
   - path: mIcon
     value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
   - path: mPriority
@@ -987,14 +918,6 @@ assets:
       value: Drive
     - path: mAmount
       value: 1
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:

@@ -32,14 +32,6 @@ assets:
       value: 45
     - path: bIsFluid
       value: false
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -117,14 +109,6 @@ assets:
     - path: mAmount
       value: 60
     - path: bIsFluid
-      value: false
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
       value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -282,14 +266,6 @@ assets:
       value: 60
     - path: bIsFluid
       value: false
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -446,14 +422,6 @@ assets:
       value: 120
     - path: bIsFluid
       value: false
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -531,14 +499,6 @@ assets:
     - path: mAmount
       value: 120
     - path: bIsFluid
-      value: false
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
       value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C

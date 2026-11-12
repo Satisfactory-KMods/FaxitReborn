@@ -26,15 +26,7 @@ assets:
       Amount: 120
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 120
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
+  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -68,15 +60,7 @@ assets:
       Amount: 50
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
       Amount: 50
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
+  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -572,15 +556,7 @@ assets:
       Amount: 15
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
       Amount: 25
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
+  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -647,15 +623,7 @@ assets:
       Amount: 120
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_7.Desc_SpaceElevatorPart_7_C
       Amount: 20
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: BufferInventory
-    - path: mAmount
-      value: 1
-    - path: bUseCapacityTypeDefaultAmount
-      value: false
+  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
