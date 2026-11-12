@@ -1,559 +1,588 @@
 type: dataasset
 assets:
-  - id: Task_SolidSpeed60
-    class: /Script/KAPI.KAPIDeliveryTask
+- id: Task_SolidSpeed60
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 60/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 15 to 60 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/SteelPlate/UI/IconDesc_SteelBeam_256.IconDesc_SteelBeam_256
+  - path: mPriority
+    value: 60
+  - path: mCoordinate
+    value:
+      X: -1
+      Y: -3
+  - path: mParentTask
+    value: 8
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+      Amount: 250
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+      Amount: 250
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
+      Amount: 90
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Solid Transfer 60/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 15 to 60 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/SteelPlate/UI/IconDesc_SteelBeam_256.IconDesc_SteelBeam_256
-      - path: mPriority
-        value: 60
-      - path: mCoordinate
-        value:
-          X: -1
-          Y: -3
-      - path: mParentTask
-        value: 8
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
-            Amount: 250
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
-            Amount: 250
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
-            Amount: 90
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 2
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45
-          - path: bIsFluid
-            value: false
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-        properties:
-          - path: mCapacityType
-            value: BufferInventory
-          - path: mAmount
-            value: 1
-          - path: bUseCapacityTypeDefaultAmount
-            value: false
-
-  - id: Task_FluidSpeed75
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 45
+    - path: bIsFluid
+      value: false
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 75 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 30 to 75 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Motor/UI/IconDesc_Engine_256.IconDesc_Engine_256
-      - path: mPriority
-        value: 59
-      - path: mCoordinate
-        value:
-          X: 1
-          Y: -4
-      - path: mParentTask
-        value: 8
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
-            Amount: 60
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
-            Amount: 100
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 80
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 4
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed120
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mCapacityType
+      value: BufferInventory
+    - path: mAmount
+      value: 1
+    - path: bUseCapacityTypeDefaultAmount
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Solid Transfer 120/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 60 to 120 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Stator/UI/IconDesc_Stator_256.IconDesc_Stator_256
-      - path: mPriority
-        value: 58
-      - path: mCoordinate
-        value:
-          X: -2
-          Y: -4
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Stator/Desc_Stator.Desc_Stator_C
-            Amount: 100
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
-            Amount: 100
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 80
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 3
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 60
-          - path: bIsFluid
-            value: false
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-        properties:
-          - path: mCapacityType
-            value: BufferInventory
-          - path: mAmount
-            value: 1
-          - path: bUseCapacityTypeDefaultAmount
-            value: false
-
-  - id: Task_FluidSpeed120
-    class: /Script/KAPI.KAPIDeliveryTask
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 2
+- id: Task_FluidSpeed75
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 75 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 30 to 75 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Motor/UI/IconDesc_Engine_256.IconDesc_Engine_256
+  - path: mPriority
+    value: 59
+  - path: mCoordinate
+    value:
+      X: 1
+      Y: -4
+  - path: mParentTask
+    value: 8
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
+      Amount: 60
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+      Amount: 100
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 80
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 120 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 75 to 120 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Stator/UI/IconDesc_Stator_256.IconDesc_Stator_256
-      - path: mPriority
-        value: 57
-      - path: mCoordinate
-        value:
-          X: 2
-          Y: -5
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Stator/Desc_Stator.Desc_Stator_C
-            Amount: 120
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
-            Amount: 250
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 90
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 6
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed180
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 45000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Solid Transfer 180/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 120 to 180 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/UI/IconDesc_EncasedSteelBeam_256.IconDesc_EncasedSteelBeam_256
-      - path: mPriority
-        value: 56
-      - path: mCoordinate
-        value:
-          X: -3
-          Y: -5
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/Desc_SteelPlateReinforced.Desc_SteelPlateReinforced_C
-            Amount: 120
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
-            Amount: 250
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 90
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 4
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 60
-          - path: bIsFluid
-            value: false
-
-  - id: Task_FluidSpeed165
-    class: /Script/KAPI.KAPIDeliveryTask
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 4
+- id: Task_SolidSpeed120
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 120/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 60 to 120 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Stator/UI/IconDesc_Stator_256.IconDesc_Stator_256
+  - path: mPriority
+    value: 58
+  - path: mCoordinate
+    value:
+      X: -2
+      Y: -4
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Stator/Desc_Stator.Desc_Stator_C
+      Amount: 100
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+      Amount: 100
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 80
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 165 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 120 to 165 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
-      - path: mPriority
-        value: 55
-      - path: mCoordinate
-        value:
-          X: 3
-          Y: -6
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Plastic/Desc_Plastic.Desc_Plastic_C
-            Amount: 300
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
-            Amount: 100
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 80
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 8
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed240
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 60
+    - path: bIsFluid
+      value: false
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
     properties:
-      - path: mName
-        value: "Solid Transfer 240/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 180 to 240 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/CircuitBoard/UI/IconDesc_CircuitBoard_256.IconDesc_CircuitBoard_256
-      - path: mPriority
-        value: 54
-      - path: mCoordinate
-        value:
-          X: -4
-          Y: -6
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
-            Amount: 120
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
-            Amount: 100
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 80
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 5
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 60
-          - path: bIsFluid
-            value: false
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-        properties:
-          - path: mCapacityType
-            value: BufferInventory
-          - path: mAmount
-            value: 1
-          - path: bUseCapacityTypeDefaultAmount
-            value: false
-
-  - id: Task_FluidSpeed210
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mCapacityType
+      value: BufferInventory
+    - path: mAmount
+      value: 1
+    - path: bUseCapacityTypeDefaultAmount
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 210 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 165 to 210 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/HighSpeedWire/UI/IconDesc_Quickwire_256.IconDesc_Quickwire_256
-      - path: mPriority
-        value: 53
-      - path: mCoordinate
-        value:
-          X: 4
-          Y: -7
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
-            Amount: 750
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 60
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 90
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
-            Amount: 1
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed360
-    class: /Script/KAPI.KAPIDeliveryTask
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 3
+- id: Task_FluidSpeed120
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 120 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 75 to 120 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Stator/UI/IconDesc_Stator_256.IconDesc_Stator_256
+  - path: mPriority
+    value: 57
+  - path: mCoordinate
+    value:
+      X: 2
+      Y: -5
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Stator/Desc_Stator.Desc_Stator_C
+      Amount: 120
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+      Amount: 250
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 90
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Solid Transfer 360/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 240 to 360 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/HighSpeedWire/UI/IconDesc_Quickwire_256.IconDesc_Quickwire_256
-      - path: mPriority
-        value: 52
-      - path: mCoordinate
-        value:
-          X: -5
-          Y: -7
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
-            Amount: 750
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 60
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 90
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 6
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 120
-          - path: bIsFluid
-            value: false
-
-  - id: Task_FluidSpeed255
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 45000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 255 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 210 to 255 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
-      - path: mPriority
-        value: 51
-      - path: mCoordinate
-        value:
-          X: 5
-          Y: -8
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
-            Amount: 80
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 50
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
-            Amount: 30
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
-            Amount: 1
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 45000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed480
-    class: /Script/KAPI.KAPIDeliveryTask
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 6
+- id: Task_SolidSpeed180
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 180/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 120 to 180 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/UI/IconDesc_EncasedSteelBeam_256.IconDesc_EncasedSteelBeam_256
+  - path: mPriority
+    value: 56
+  - path: mCoordinate
+    value:
+      X: -3
+      Y: -5
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/Desc_SteelPlateReinforced.Desc_SteelPlateReinforced_C
+      Amount: 120
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+      Amount: 250
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 90
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Solid Transfer 480/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 360 to 480 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
-      - path: mPriority
-        value: 50
-      - path: mCoordinate
-        value:
-          X: -6
-          Y: -8
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
-            Amount: 60
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 50
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
-            Amount: 30
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 8
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 120
-          - path: bIsFluid
-            value: false
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-        properties:
-          - path: mCapacityType
-            value: BufferInventory
-          - path: mAmount
-            value: 1
-          - path: bUseCapacityTypeDefaultAmount
-            value: false
-
-  - id: Task_FluidSpeed285
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 60
+    - path: bIsFluid
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 285 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 255 to 285 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
-      - path: mPriority
-        value: 49
-      - path: mCoordinate
-        value:
-          X: 6
-          Y: -9
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
-            Amount: 80
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 60
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
-            Amount: 40
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
-            Amount: 1
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 30000
-          - path: bIsFluid
-            value: true
-
-  - id: Task_SolidSpeed600
-    class: /Script/KAPI.KAPIDeliveryTask
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 4
+- id: Task_FluidSpeed165
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 165 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 120 to 165 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
+  - path: mPriority
+    value: 55
+  - path: mCoordinate
+    value:
+      X: 3
+      Y: -6
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Plastic/Desc_Plastic.Desc_Plastic_C
+      Amount: 300
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+      Amount: 100
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 80
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
     properties:
-      - path: mName
-        value: "Solid Transfer 600/min"
-      - path: mDescription
-        value: "Raise Faxit solid transfer from 480 to final 600 items per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-      - path: mPriority
-        value: 48
-      - path: mCoordinate
-        value:
-          X: -7
-          Y: -9
-      - path: mParentTask
-        value: 128
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
-            Amount: 50
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 60
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
-            Amount: 40
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
-            Amount: 10
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 120
-          - path: bIsFluid
-            value: false
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-        properties:
-          - path: mCapacityType
-            value: BufferInventory
-          - path: mAmount
-            value: 1
-          - path: bUseCapacityTypeDefaultAmount
-            value: false
-
-  - id: Task_FluidSpeed300
-    class: /Script/KAPI.KAPIDeliveryTask
+    - path: mAmount
+      value: 45000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
-      - path: mName
-        value: "Fluid Transfer 300 m³/min"
-      - path: mDescription
-        value: "Raise Faxit fluid transfer from 285 to final 300 cubic meters per minute."
-      - path: mIcon
-        value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-      - path: mPriority
-        value: 47
-      - path: mCoordinate
-        value:
-          X: 7
-          Y: -10
-      - path: mParentTask
-        value: 64
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
-            Amount: 60
-          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
-            Amount: 80
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
-            Amount: 45
-      - path: mRewards
-        value:
-          - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
-            Amount: 2
-    unlocks:
-      - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-        properties:
-          - path: mAmount
-            value: 15000
-          - path: bIsFluid
-            value: true
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 8
+- id: Task_SolidSpeed240
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 240/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 180 to 240 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/CircuitBoard/UI/IconDesc_CircuitBoard_256.IconDesc_CircuitBoard_256
+  - path: mPriority
+    value: 54
+  - path: mCoordinate
+    value:
+      X: -4
+      Y: -6
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+      Amount: 120
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+      Amount: 100
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 80
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 60
+    - path: bIsFluid
+      value: false
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+    properties:
+    - path: mCapacityType
+      value: BufferInventory
+    - path: mAmount
+      value: 1
+    - path: bUseCapacityTypeDefaultAmount
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 5
+- id: Task_FluidSpeed210
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 210 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 165 to 210 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/HighSpeedWire/UI/IconDesc_Quickwire_256.IconDesc_Quickwire_256
+  - path: mPriority
+    value: 53
+  - path: mCoordinate
+    value:
+      X: 4
+      Y: -7
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
+      Amount: 750
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 60
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 90
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 45000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
+        Amount: 1
+- id: Task_SolidSpeed360
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 360/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 240 to 360 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/HighSpeedWire/UI/IconDesc_Quickwire_256.IconDesc_Quickwire_256
+  - path: mPriority
+    value: 52
+  - path: mCoordinate
+    value:
+      X: -5
+      Y: -7
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
+      Amount: 750
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 60
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+      Amount: 90
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 120
+    - path: bIsFluid
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 6
+- id: Task_FluidSpeed255
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 255 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 210 to 255 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
+  - path: mPriority
+    value: 51
+  - path: mCoordinate
+    value:
+      X: 5
+      Y: -8
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
+      Amount: 80
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 50
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+      Amount: 30
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 45000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
+        Amount: 1
+- id: Task_SolidSpeed480
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 480/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 360 to 480 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+  - path: mPriority
+    value: 50
+  - path: mCoordinate
+    value:
+      X: -6
+      Y: -8
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+      Amount: 60
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 50
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+      Amount: 30
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 120
+    - path: bIsFluid
+      value: false
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+    properties:
+    - path: mCapacityType
+      value: BufferInventory
+    - path: mAmount
+      value: 1
+    - path: bUseCapacityTypeDefaultAmount
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 8
+- id: Task_FluidSpeed285
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 285 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 255 to 285 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+  - path: mPriority
+    value: 49
+  - path: mCoordinate
+    value:
+      X: 6
+      Y: -9
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+      Amount: 80
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 60
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+      Amount: 40
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 30000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
+        Amount: 1
+- id: Task_SolidSpeed600
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Solid Transfer 600/min
+  - path: mDescription
+    value: Raise Faxit solid transfer from 480 to final 600 items per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+  - path: mPriority
+    value: 48
+  - path: mCoordinate
+    value:
+      X: -7
+      Y: -9
+  - path: mParentTask
+    value: 128
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+      Amount: 50
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 60
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+      Amount: 40
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 120
+    - path: bIsFluid
+      value: false
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+    properties:
+    - path: mCapacityType
+      value: BufferInventory
+    - path: mAmount
+      value: 1
+    - path: bUseCapacityTypeDefaultAmount
+      value: false
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
+        Amount: 10
+- id: Task_FluidSpeed300
+  class: /Script/KAPI.KAPIDeliveryTask
+  properties:
+  - path: mName
+    value: Fluid Transfer 300 m³/min
+  - path: mDescription
+    value: Raise Faxit fluid transfer from 285 to final 300 cubic meters per minute.
+  - path: mIcon
+    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+  - path: mPriority
+    value: 47
+  - path: mCoordinate
+    value:
+      X: 7
+      Y: -10
+  - path: mParentTask
+    value: 64
+  - path: mCosts
+    value:
+    - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+      Amount: 60
+    - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+      Amount: 80
+    - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+      Amount: 45
+  unlocks:
+  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+    properties:
+    - path: mAmount
+      value: 15000
+    - path: bIsFluid
+      value: true
+  rewards:
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
+    properties:
+      mRequiredCompletion: 0
+      mItems:
+      - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
+        Amount: 2
