@@ -35,3 +35,7 @@ Delivery-tree costs now follow the game's tiers from the bottom of the tree (Tie
 - Existing byte allocations, disk rewards, calibration tasks, drive slots, and
   progression prerequisites are preserved. Extra bytes are available to allocate
   in the Storage Nexus.
+
+## Fixes
+
+- The Network Backbone task shows the Network Tower icon again.

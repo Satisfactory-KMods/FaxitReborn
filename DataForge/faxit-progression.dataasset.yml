@@ -691,7 +691,7 @@ assets:
   - path: mDescription
     value: Unlock network tower, large pole and fourth cable style.
   - path: mIcon
-    value: /KLib/Assets/Buildings/Faxit/UI/Icons/Icon_BuildS_NetworkTower.Icon_BuildS_NetworkTower
+    value: /KLib/Assets/Buildings/Faxit/UI/Icons/IconDesc_CS_Tower_256.IconDesc_CS_Tower_256
   - path: mPriority
     value: 86
   - path: mCoordinate
