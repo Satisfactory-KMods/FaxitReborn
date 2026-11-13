@@ -486,11 +486,6 @@ assets:
     value:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 10
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitFeatureUnlock.BP_FaxitFeatureUnlock_C
-    properties:
-    - path: mFeature
-      value: Sink
 - id: Task_DimensionalDepot
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -516,11 +511,6 @@ assets:
       Amount: 250
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 250
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitFeatureUnlock.BP_FaxitFeatureUnlock_C
-    properties:
-    - path: mFeature
-      value: Depot
 - id: Task_FluidFaxing
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
