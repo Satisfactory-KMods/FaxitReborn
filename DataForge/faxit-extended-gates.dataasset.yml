@@ -24,7 +24,6 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
       Amount: 40
-  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -56,7 +55,6 @@ assets:
       Amount: 25
     - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
       Amount: 300
-  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -88,7 +86,6 @@ assets:
       Amount: 190
     - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
       Amount: 30
-  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -120,7 +117,6 @@ assets:
       Amount: 30
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
       Amount: 20
-  unlocks: []
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:

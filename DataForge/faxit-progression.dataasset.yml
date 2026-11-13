@@ -32,25 +32,6 @@ assets:
       - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
     - path: mRequireAllSchematicsToBePurchased
       value: true
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Core.Recipe_CS_Core_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable.Recipe_CS_Cable_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleStand.Recipe_CS_PoleStand_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_Cs_PoleWall.Recipe_Cs_PoleWall_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleWallDouble.Recipe_CS_PoleWallDouble_C
-      - Recipe_Faxit_PolarizationFrame
-      - Recipe_Faxit_PoledKerrCrystal
-      - Recipe_Faxit_DataCable
-      - Recipe_Faxit_IronSheet
-      - Recipe_FaxitDrive_Mk1
-  - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
-    properties:
-    - path: mNumInventorySlotsToUnlock
-      value: 2
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -58,6 +39,28 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Core.Recipe_CS_Core_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable.Recipe_CS_Cable_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleStand.Recipe_CS_PoleStand_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_Cs_PoleWall.Recipe_Cs_PoleWall_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleWallDouble.Recipe_CS_PoleWallDouble_C
+        - Recipe_Faxit_PolarizationFrame
+        - Recipe_Faxit_PoledKerrCrystal
+        - Recipe_Faxit_DataCable
+        - Recipe_Faxit_IronSheet
+        - Recipe_FaxitDrive_Mk1
+    - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
+      properties:
+      - path: mNumInventorySlotsToUnlock
+        value: 2
 - id: Task_Network2
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -83,13 +86,6 @@ assets:
       Amount: 450
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 300
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -97,6 +93,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 4
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -124,13 +130,6 @@ assets:
       Amount: 400
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 400
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -138,6 +137,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 3
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -165,13 +174,6 @@ assets:
       Amount: 150
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
       Amount: 150
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -179,6 +181,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 6
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -206,13 +218,6 @@ assets:
       Amount: 190
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 400
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -220,6 +225,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 5
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -247,13 +262,6 @@ assets:
       Amount: 180
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
       Amount: 150
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -261,6 +269,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 8
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network7
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -288,13 +306,6 @@ assets:
       Amount: 550
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -302,6 +313,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network8
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -329,13 +350,6 @@ assets:
       Amount: 90
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -343,6 +357,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network9
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -370,13 +394,6 @@ assets:
       Amount: 80
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -384,6 +401,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_Network10
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -411,13 +438,6 @@ assets:
       Amount: 180
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
       Amount: 110
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Network
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -425,6 +445,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Network
+      - path: mAmount
+        value: 1
 - id: Task_SolidFaxing
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -450,14 +480,6 @@ assets:
       Amount: 300
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 200
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_InputSolid.Recipe_CS_InputSolid_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Output_Solid.Recipe_CS_Output_Solid_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_2.Recipe_CS_Cable_2_C
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -465,6 +487,17 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_InputSolid.Recipe_CS_InputSolid_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Output_Solid.Recipe_CS_Output_Solid_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_2.Recipe_CS_Cable_2_C
 - id: Task_DepotSinking
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -536,14 +569,6 @@ assets:
       Amount: 400
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 250
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Input_Fluid.Recipe_CS_Input_Fluid_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Output_Fluid.Recipe_CS_Output_Fluid_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_3.Recipe_CS_Cable_3_C
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -551,6 +576,17 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 4
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Input_Fluid.Recipe_CS_Input_Fluid_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Output_Fluid.Recipe_CS_Output_Fluid_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_3.Recipe_CS_Cable_3_C
 - id: Task_AutomatedDelivery
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -579,20 +615,6 @@ assets:
       Amount: 100
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
       Amount: 100
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Delivery.Recipe_CS_Delivery_C
-  - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
-    properties:
-    - path: mNumInventorySlotsToUnlock
-      value: 1
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -600,6 +622,23 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 6
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Delivery.Recipe_CS_Delivery_C
+    - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
+      properties:
+      - path: mNumInventorySlotsToUnlock
+        value: 1
+    - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+      properties:
+      - path: mAmount
+        value: 1
 - id: Task_RemoteTerminal
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -627,13 +666,6 @@ assets:
       Amount: 120
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
       Amount: 250
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Terminal.Recipe_CS_Terminal_C
-      - Recipe_Faxit_PhotonicProcessor
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -641,6 +673,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 5
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Terminal.Recipe_CS_Terminal_C
+        - Recipe_Faxit_PhotonicProcessor
 - id: Task_NetworkBackbone
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -668,14 +710,6 @@ assets:
       Amount: 50
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
       Amount: 100
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Tower.Recipe_CS_Tower_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleStand_2.Recipe_CS_PoleStand_2_C
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_4.Recipe_CS_Cable_4_C
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -683,6 +717,17 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 8
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Tower.Recipe_CS_Tower_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_PoleStand_2.Recipe_CS_PoleStand_2_C
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_4.Recipe_CS_Cable_4_C
 - id: Task_MediumDrive
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -712,19 +757,6 @@ assets:
       Amount: 60
     - ItemClass: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk1.Desc_Faxit_DimensionalDrive_Mk1_C
       Amount: 1
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - Recipe_FaxitDrive_Mk2
-      - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_5.Recipe_CS_Cable_5_C
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Drive
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -732,6 +764,22 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - Recipe_FaxitDrive_Mk2
+        - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_Cable_5.Recipe_CS_Cable_5_C
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Drive
+      - path: mAmount
+        value: 1
 - id: Task_LargeDrive
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -761,18 +809,6 @@ assets:
       Amount: 50
     - ItemClass: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk2.Desc_Faxit_DimensionalDrive_Mk2_C
       Amount: 1
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - Recipe_FaxitDrive_Mk3
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Drive
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -780,6 +816,21 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - Recipe_FaxitDrive_Mk3
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Drive
+      - path: mAmount
+        value: 1
 - id: Task_HugeDrive
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -809,18 +860,6 @@ assets:
       Amount: 60
     - ItemClass: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk3.Desc_Faxit_DimensionalDrive_Mk3_C
       Amount: 1
-  unlocks:
-  - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
-    properties:
-    - path: mRecipes
-      value:
-      - Recipe_FaxitDrive_Mk4
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Drive
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -828,6 +867,21 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+      properties:
+      - path: mRecipes
+        value:
+        - Recipe_FaxitDrive_Mk4
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Drive
+      - path: mAmount
+        value: 1
 - id: Task_DeliveryThroughput
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -855,15 +909,6 @@ assets:
       Amount: 120
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
-    properties:
-    - path: mNumInventorySlotsToUnlock
-      value: 2
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 2
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -871,6 +916,18 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_DeliverInventorySlotUnlock.BP_DeliverInventorySlotUnlock_C
+      properties:
+      - path: mNumInventorySlotsToUnlock
+        value: 2
+    - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+      properties:
+      - path: mAmount
+        value: 2
 - id: Task_OverflowAutomation
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -901,13 +958,6 @@ assets:
       Amount: 20
     - ItemClass: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk4.Desc_Faxit_DimensionalDrive_Mk4_C
       Amount: 1
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
-    properties:
-    - path: mCapacityType
-      value: Drive
-    - path: mAmount
-      value: 1
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -915,3 +965,13 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+      properties:
+      - path: mCapacityType
+        value: Drive
+      - path: mAmount
+        value: 1

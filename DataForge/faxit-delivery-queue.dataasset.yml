@@ -25,11 +25,15 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 1
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue2
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -55,11 +59,15 @@ assets:
       Amount: 15
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 2
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -85,11 +93,15 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 3
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -115,11 +127,15 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 4
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -145,11 +161,15 @@ assets:
       Amount: 15
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 5
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -175,11 +195,15 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 6
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue7
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -205,11 +229,15 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 7
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue8
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -235,11 +263,15 @@ assets:
       Amount: 15
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 8
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue9
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -265,11 +297,15 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 9
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1
 - id: Task_DeliveryQueue10
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -295,8 +331,12 @@ assets:
       Amount: 20
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 10
-  unlocks:
-  - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
-    properties:
-    - path: mAmount
-      value: 1
+  rewards:
+    - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+      properties:
+        mRequiredCompletion: 1
+      unlocks:
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskQueueSlotUnlock
+        properties:
+        - path: mAmount
+          value: 1

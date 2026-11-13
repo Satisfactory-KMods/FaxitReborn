@@ -25,11 +25,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_1_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -54,11 +58,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_1_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -83,11 +91,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_1_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -112,11 +124,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_1_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -141,11 +157,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_1_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -172,11 +192,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
 
   - id: Upgrade_Somersloop_1_DepotStack_2
@@ -202,11 +226,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_1_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -231,11 +259,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_1_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -260,11 +292,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_1_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -289,11 +325,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_1_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -320,11 +360,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_1_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -349,11 +393,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_1_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -378,11 +426,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_1_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -407,11 +459,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_1_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -436,11 +492,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_1_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -467,11 +527,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_1_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -496,11 +560,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_1_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -525,11 +593,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_1_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -554,11 +626,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_1_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -583,11 +659,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_2_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -614,11 +694,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_2_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -643,11 +727,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_2_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -672,11 +760,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_2_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -701,11 +793,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_2_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -730,11 +826,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_2_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -761,11 +861,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_2_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -790,11 +894,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_2_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -819,11 +927,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_2_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -848,11 +960,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_2_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -877,11 +993,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_2_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -908,11 +1028,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_2_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -937,11 +1061,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_2_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -966,11 +1094,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_2_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -995,11 +1127,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_2_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1024,11 +1160,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_2_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1055,11 +1195,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_2_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1084,11 +1228,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_2_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1113,11 +1261,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_2_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1142,11 +1294,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_2_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1171,11 +1327,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_3_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1202,11 +1362,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_3_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1231,11 +1395,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_3_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1260,11 +1428,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_3_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1289,11 +1461,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_3_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1318,11 +1494,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_3_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1349,11 +1529,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_3_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1378,11 +1562,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_3_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1407,11 +1595,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_3_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1436,11 +1628,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_3_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1465,11 +1661,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_3_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1496,11 +1696,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_3_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1525,11 +1729,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_3_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1554,11 +1762,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_3_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1583,11 +1795,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_3_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1612,11 +1828,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_3_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1643,11 +1863,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_3_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1672,11 +1896,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_3_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1701,11 +1929,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_3_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1730,11 +1962,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_3_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1759,11 +1995,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_4_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1790,11 +2030,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_4_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1819,11 +2063,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_4_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1848,11 +2096,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_4_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1877,11 +2129,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_4_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1906,11 +2162,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_4_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1937,11 +2197,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_4_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1966,11 +2230,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_4_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -1995,11 +2263,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_4_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2024,11 +2296,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_4_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2053,11 +2329,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_4_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2084,11 +2364,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_4_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2113,11 +2397,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_4_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2142,11 +2430,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_4_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2171,11 +2463,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_4_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2200,11 +2496,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_4_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2231,11 +2531,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_4_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2260,11 +2564,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_4_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2289,11 +2597,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_4_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2318,11 +2630,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_4_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2347,11 +2663,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_5_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2378,11 +2698,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_5_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2407,11 +2731,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_5_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2436,11 +2764,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_5_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2465,11 +2797,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_5_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2494,11 +2830,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Somersloop_5_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2525,11 +2865,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_5_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2554,11 +2898,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_5_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2583,11 +2931,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_5_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2612,11 +2964,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Somersloop_5_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2641,11 +2997,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_5_Inventory_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2672,11 +3032,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_5_Inventory_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2701,11 +3065,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_5_Inventory_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2730,11 +3098,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_5_Inventory_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2759,11 +3131,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_5_Inventory_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2788,11 +3164,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mNumInventorySlotsToUnlock
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockInventorySlot.BP_UnlockInventorySlot_C
+            properties:
+              - path: mNumInventorySlotsToUnlock
+                value: 1
 
   - id: Upgrade_Mercer_5_DepotStack_1
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2819,11 +3199,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 1
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_5_DepotStack_2
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2848,11 +3232,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 2
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_5_DepotStack_3
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2877,11 +3265,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 3
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_5_DepotStack_4
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2906,11 +3298,15 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 4
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1
 
   - id: Upgrade_Mercer_5_DepotStack_5
     class: /Script/KAPI.KAPIDeliveryTask
@@ -2935,8 +3331,12 @@ assets:
             Amount: 1
           - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
             Amount: 5
-    unlocks:
-      - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
-          - path: mItemStackLimitIncrease
-            value: 1
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockCentralStorageItemLimit.BP_UnlockCentralStorageItemLimit_C
+            properties:
+              - path: mItemStackLimitIncrease
+                value: 1

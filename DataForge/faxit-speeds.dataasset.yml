@@ -25,13 +25,6 @@ assets:
       Amount: 250
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -39,6 +32,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed75
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -64,13 +67,6 @@ assets:
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -78,6 +74,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 4
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed120
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -103,13 +109,6 @@ assets:
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 60
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -117,6 +116,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 3
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 60
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed120
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -142,13 +151,6 @@ assets:
       Amount: 250
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -156,6 +158,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 6
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed180
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -181,13 +193,6 @@ assets:
       Amount: 250
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 60
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -195,6 +200,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 4
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 60
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed165
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -220,13 +235,6 @@ assets:
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -234,6 +242,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 8
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed240
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -259,13 +277,6 @@ assets:
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 80
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 60
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -273,6 +284,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 5
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 60
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed210
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -298,13 +319,6 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -312,6 +326,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed360
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -337,13 +361,6 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       Amount: 90
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 120
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -351,6 +368,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 6
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 120
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed255
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -376,13 +403,6 @@ assets:
       Amount: 50
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       Amount: 30
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 45000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -390,6 +410,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 45000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed480
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -415,13 +445,6 @@ assets:
       Amount: 50
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       Amount: 30
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 120
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -429,6 +452,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 8
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 120
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed285
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -454,13 +487,6 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       Amount: 40
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 30000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -468,6 +494,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
         Amount: 1
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 30000
+      - path: bIsFluid
+        value: true
 - id: Task_SolidSpeed600
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -493,13 +529,6 @@ assets:
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       Amount: 40
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 120
-    - path: bIsFluid
-      value: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -507,6 +536,16 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Resource/Environment/Crystal/Desc_CrystalShard.Desc_CrystalShard_C
         Amount: 10
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 120
+      - path: bIsFluid
+        value: false
 - id: Task_FluidSpeed300
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
@@ -532,13 +571,6 @@ assets:
       Amount: 80
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       Amount: 45
-  unlocks:
-  - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
-    properties:
-    - path: mAmount
-      value: 15000
-    - path: bIsFluid
-      value: true
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -546,3 +578,13 @@ assets:
       mItems:
       - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT1.Desc_WAT1_C
         Amount: 2
+  - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+    properties:
+      mRequiredCompletion: 1
+    unlocks:
+    - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+      properties:
+      - path: mAmount
+        value: 15000
+      - path: bIsFluid
+        value: true
