@@ -3,22 +3,15 @@ assets:
 - id: Task_Network11
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XI
-  - path: mDescription
-    value: Raise total Faxit network capacity from ten to eleven.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
-  - path: mPriority
-    value: 50
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XI
+    mDescription: Raise total Faxit network capacity from ten to eleven.
+    mIcon: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
+    mPriority: 50
+    mCoordinate:
       X: -1
       Y: -11
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
       Amount: 300
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
@@ -40,29 +33,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network12
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XII
-  - path: mDescription
-    value: Raise total Faxit network capacity from eleven to twelve.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
-  - path: mPriority
-    value: 49
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XII
+    mDescription: Raise total Faxit network capacity from eleven to twelve.
+    mIcon: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
+    mPriority: 49
+    mCoordinate:
       X: -2
       Y: -12
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
       Amount: 90
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
@@ -84,29 +68,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network13
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XIII
-  - path: mDescription
-    value: Raise total Faxit network capacity from twelve to thirteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
-  - path: mPriority
-    value: 48
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XIII
+    mDescription: Raise total Faxit network capacity from twelve to thirteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
+    mPriority: 48
+    mCoordinate:
       X: -3
       Y: -13
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
       Amount: 200
     - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
@@ -128,29 +103,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network14
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XIV
-  - path: mDescription
-    value: Raise total Faxit network capacity from thirteen to fourteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/CoolingSystem/UI/IconDesc_CoolingSystem_256.IconDesc_CoolingSystem_256
-  - path: mPriority
-    value: 47
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XIV
+    mDescription: Raise total Faxit network capacity from thirteen to fourteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/CoolingSystem/UI/IconDesc_CoolingSystem_256.IconDesc_CoolingSystem_256
+    mPriority: 47
+    mCoordinate:
       X: -4
       Y: -14
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CoolingSystem/Desc_CoolingSystem.Desc_CoolingSystem_C
       Amount: 90
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlateReinforced/Desc_AluminumPlateReinforced.Desc_AluminumPlateReinforced_C
@@ -172,29 +138,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network15
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XV
-  - path: mDescription
-    value: Raise total Faxit network capacity from fourteen to fifteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/UI/IconDesc_ElectromagneticControlRod_256.IconDesc_ElectromagneticControlRod_256
-  - path: mPriority
-    value: 46
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XV
+    mDescription: Raise total Faxit network capacity from fourteen to fifteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/UI/IconDesc_ElectromagneticControlRod_256.IconDesc_ElectromagneticControlRod_256
+    mPriority: 46
+    mCoordinate:
       X: -4
       Y: -15
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlateReinforced/Desc_AluminumPlateReinforced.Desc_AluminumPlateReinforced_C
       Amount: 190
     - ItemClass: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/Desc_ElectromagneticControlRod.Desc_ElectromagneticControlRod_C
@@ -216,29 +173,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network16
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XVI
-  - path: mDescription
-    value: Raise total Faxit network capacity from fifteen to sixteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/TurboMotor/UI/IconDesc_TurboMotor_256.IconDesc_TurboMotor_256
-  - path: mPriority
-    value: 45
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XVI
+    mDescription: Raise total Faxit network capacity from fifteen to sixteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/TurboMotor/UI/IconDesc_TurboMotor_256.IconDesc_TurboMotor_256
+    mPriority: 45
+    mCoordinate:
       X: -5
       Y: -16
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/MotorLightweight/Desc_MotorLightweight.Desc_MotorLightweight_C
       Amount: 70
     - ItemClass: /Game/FactoryGame/Resource/Parts/CoolingSystem/Desc_CoolingSystem.Desc_CoolingSystem_C
@@ -260,29 +208,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network17
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XVII
-  - path: mDescription
-    value: Raise total Faxit network capacity from sixteen to seventeen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/TemporalProcessor/UI/IconDesc_TemporalProcessor_256.IconDesc_TemporalProcessor_256
-  - path: mPriority
-    value: 44
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XVII
+    mDescription: Raise total Faxit network capacity from sixteen to seventeen.
+    mIcon: /Game/FactoryGame/Resource/Parts/TemporalProcessor/UI/IconDesc_TemporalProcessor_256.IconDesc_TemporalProcessor_256
+    mPriority: 44
+    mCoordinate:
       X: -6
       Y: -17
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/TemporalProcessor/Desc_TemporalProcessor.Desc_TemporalProcessor_C
       Amount: 30
     - ItemClass: /Game/FactoryGame/Resource/Parts/QuantumOscillator/Desc_QuantumOscillator.Desc_QuantumOscillator_C
@@ -304,29 +243,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network18
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XVIII
-  - path: mDescription
-    value: Raise total Faxit network capacity from seventeen to eighteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/TemporalProcessor/UI/IconDesc_TemporalProcessor_256.IconDesc_TemporalProcessor_256
-  - path: mPriority
-    value: 43
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XVIII
+    mDescription: Raise total Faxit network capacity from seventeen to eighteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/TemporalProcessor/UI/IconDesc_TemporalProcessor_256.IconDesc_TemporalProcessor_256
+    mPriority: 43
+    mCoordinate:
       X: -6
       Y: -18
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/TemporalProcessor/Desc_TemporalProcessor.Desc_TemporalProcessor_C
       Amount: 40
     - ItemClass: /Game/FactoryGame/Resource/Parts/QuantumOscillator/Desc_QuantumOscillator.Desc_QuantumOscillator_C
@@ -348,29 +278,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network19
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XIX
-  - path: mDescription
-    value: Raise total Faxit network capacity from eighteen to nineteen.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/SuperpositionOscillator/UI/IconDesc_SuperPositionOscillator_256.IconDesc_SuperPositionOscillator_256
-  - path: mPriority
-    value: 42
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XIX
+    mDescription: Raise total Faxit network capacity from eighteen to nineteen.
+    mIcon: /Game/FactoryGame/Resource/Parts/SuperpositionOscillator/UI/IconDesc_SuperPositionOscillator_256.IconDesc_SuperPositionOscillator_256
+    mPriority: 42
+    mCoordinate:
       X: -6
       Y: -19
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/QuantumOscillator/Desc_QuantumOscillator.Desc_QuantumOscillator_C
       Amount: 45
     - ItemClass: /Game/FactoryGame/Resource/Parts/TimeCrystal/Desc_TimeCrystal.Desc_TimeCrystal_C
@@ -392,29 +313,20 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1
 - id: Task_Network20
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Nexus Expansion XX
-  - path: mDescription
-    value: Complete second Nexus expansion and raise total Faxit capacity to twenty networks.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ExoticMatter/UI/IconDesc_ExoticMatter_256.IconDesc_ExoticMatter_256
-  - path: mPriority
-    value: 41
-  - path: mCoordinate
-    value:
+    mName: Nexus Expansion XX
+    mDescription: Complete second Nexus expansion and raise total Faxit capacity to twenty networks.
+    mIcon: /Game/FactoryGame/Resource/Parts/ExoticMatter/UI/IconDesc_ExoticMatter_256.IconDesc_ExoticMatter_256
+    mPriority: 41
+    mCoordinate:
       X: -6
       Y: -20
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/TimeCrystal/Desc_TimeCrystal.Desc_TimeCrystal_C
       Amount: 200
     - ItemClass: /Game/FactoryGame/Resource/Parts/FicsiteMesh/Desc_FicsiteMesh.Desc_FicsiteMesh_C
@@ -436,7 +348,5 @@ assets:
     unlocks:
     - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
       properties:
-      - path: mCapacityType
-        value: Network
-      - path: mAmount
-        value: 1
+        mCapacityType: Network
+        mAmount: 1

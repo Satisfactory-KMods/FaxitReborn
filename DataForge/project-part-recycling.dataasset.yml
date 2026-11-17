@@ -3,32 +3,23 @@ assets:
 - id: Task_ProjectPartRecyclingLicense
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Project-Part Recycling License
-  - path: mDescription
-    value: Authorize phase-based recycling of obsolete Project Assembly parts.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/UI/IconDesc_Ficsit_Coupon_256.IconDesc_Ficsit_Coupon_256
-  - path: mPriority
-    value: 30
-  - path: mTags
-    value:
+    mName: Project-Part Recycling License
+    mDescription: Authorize phase-based recycling of obsolete Project Assembly parts.
+    mIcon: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/UI/IconDesc_Ficsit_Coupon_256.IconDesc_Ficsit_Coupon_256
+    mPriority: 30
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -1
-  - path: mCosts
-    value:
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
       Amount: 10
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_MidGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_MidGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -39,34 +30,24 @@ assets:
 - id: Gate_ProjectPartPhase1
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: 'Project Recycling: Phase 1'
-  - path: mDescription
-    value: Certify Smart Plating recovery after Project Assembly Phase 1.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/SmartPlate/UI/IconDesc_SpelevatorPart_1_256.IconDesc_SpelevatorPart_1_256
-  - path: mPriority
-    value: 29
-  - path: mTags
-    value:
+    mName: 'Project Recycling: Phase 1'
+    mDescription: Certify Smart Plating recovery after Project Assembly Phase 1.
+    mIcon: /Game/FactoryGame/Resource/Parts/SmartPlate/UI/IconDesc_SpelevatorPart_1_256.IconDesc_SpelevatorPart_1_256
+    mPriority: 29
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -2
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_1.Desc_SpaceElevatorPart_1_C
       Amount: 100
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_MidGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_MidGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -77,25 +58,17 @@ assets:
 - id: Gate_ProjectPartPhase2
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: 'Project Recycling: Phase 2'
-  - path: mDescription
-    value: Certify Versatile Framework and Automated Wiring recovery after Phase 2.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Skeletalframework/UI/IconDesc_SpelevatorPart_2_256.IconDesc_SpelevatorPart_2_256
-  - path: mPriority
-    value: 28
-  - path: mTags
-    value:
+    mName: 'Project Recycling: Phase 2'
+    mDescription: Certify Versatile Framework and Automated Wiring recovery after Phase 2.
+    mIcon: /Game/FactoryGame/Resource/Parts/Skeletalframework/UI/IconDesc_SpelevatorPart_2_256.IconDesc_SpelevatorPart_2_256
+    mPriority: 28
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -3
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
@@ -103,10 +76,8 @@ assets:
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_LateGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_LateGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -117,25 +88,17 @@ assets:
 - id: Gate_ProjectPartPhase3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: 'Project Recycling: Phase 3'
-  - path: mDescription
-    value: Certify Modular Engine and Adaptive Control Unit recovery after Phase 3.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularEngine/UI/IconDesc_SpelevatorPart_4_256.IconDesc_SpelevatorPart_4_256
-  - path: mPriority
-    value: 27
-  - path: mTags
-    value:
+    mName: 'Project Recycling: Phase 3'
+    mDescription: Certify Modular Engine and Adaptive Control Unit recovery after Phase 3.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularEngine/UI/IconDesc_SpelevatorPart_4_256.IconDesc_SpelevatorPart_4_256
+    mPriority: 27
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -4
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
       Amount: 150
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
@@ -143,10 +106,8 @@ assets:
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_EndGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_EndGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -157,25 +118,17 @@ assets:
 - id: Gate_ProjectPartPhase4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: 'Project Recycling: Phase 4'
-  - path: mDescription
-    value: Certify all four Assembly-phase Project Parts after Phase 4.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/MagneticFieldGenerator/UI/IconDesc_MagneticFieldGenerator_256.IconDesc_MagneticFieldGenerator_256
-  - path: mPriority
-    value: 26
-  - path: mTags
-    value:
+    mName: 'Project Recycling: Phase 4'
+    mDescription: Certify all four Assembly-phase Project Parts after Phase 4.
+    mIcon: /Game/FactoryGame/Resource/Parts/MagneticFieldGenerator/UI/IconDesc_MagneticFieldGenerator_256.IconDesc_MagneticFieldGenerator_256
+    mPriority: 26
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -5
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_6.Desc_SpaceElevatorPart_6_C
       Amount: 100
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_7.Desc_SpaceElevatorPart_7_C
@@ -187,10 +140,8 @@ assets:
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_FoodCourt
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_FoodCourt
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -201,25 +152,17 @@ assets:
 - id: Gate_ProjectPartPhase5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: 'Project Recycling: Phase 5'
-  - path: mDescription
-    value: Certify final Project Assembly part recovery after victory.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/BallisticWarpdrive/UI/IconDesc_BallisticWarpDrive_256.IconDesc_BallisticWarpDrive_256
-  - path: mPriority
-    value: 25
-  - path: mTags
-    value:
+    mName: 'Project Recycling: Phase 5'
+    mDescription: Certify final Project Assembly part recovery after victory.
+    mIcon: /Game/FactoryGame/Resource/Parts/BallisticWarpdrive/UI/IconDesc_BallisticWarpDrive_256.IconDesc_BallisticWarpDrive_256
+    mPriority: 25
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 20
       Y: -6
-  - path: mParentTask
-    value: 8
-  - path: mCosts
-    value:
+    mParentTask: 8
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_10.Desc_SpaceElevatorPart_10_C
       Amount: 200
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_11.Desc_SpaceElevatorPart_11_C
@@ -229,10 +172,8 @@ assets:
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_Victory
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_Victory
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -243,24 +184,16 @@ assets:
 - id: Recycle_SpaceElevatorPart_1
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Smart Plating
-  - path: mDescription
-    value: Recycle 2500 surplus Smart Plating for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/SmartPlate/UI/IconDesc_SpelevatorPart_1_256.IconDesc_SpelevatorPart_1_256
-  - path: mPriority
-    value: 24
-  - path: mCoordinate
-    value:
+    mName: Recycle Smart Plating
+    mDescription: Recycle 2500 surplus Smart Plating for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/SmartPlate/UI/IconDesc_SpelevatorPart_1_256.IconDesc_SpelevatorPart_1_256
+    mPriority: 24
+    mCoordinate:
       X: 19
       Y: -2
-  - path: mParentTask
-    value: 4
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 4
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_1.Desc_SpaceElevatorPart_1_C
       mAmountRange:
         LowerBound:
@@ -270,12 +203,9 @@ assets:
           Type: Exclusive
           Value: 51
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -289,24 +219,16 @@ assets:
 - id: Recycle_SpaceElevatorPart_2
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Versatile Framework
-  - path: mDescription
-    value: Recycle 5000 surplus Versatile Framework for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Skeletalframework/UI/IconDesc_SpelevatorPart_2_256.IconDesc_SpelevatorPart_2_256
-  - path: mPriority
-    value: 23
-  - path: mCoordinate
-    value:
+    mName: Recycle Versatile Framework
+    mDescription: Recycle 5000 surplus Versatile Framework for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/Skeletalframework/UI/IconDesc_SpelevatorPart_2_256.IconDesc_SpelevatorPart_2_256
+    mPriority: 23
+    mCoordinate:
       X: 19
       Y: -3
-  - path: mParentTask
-    value: 4
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 4
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
       mAmountRange:
         LowerBound:
@@ -316,12 +238,9 @@ assets:
           Type: Exclusive
           Value: 101
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -335,24 +254,16 @@ assets:
 - id: Recycle_SpaceElevatorPart_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Automated Wiring
-  - path: mDescription
-    value: Recycle 2500 surplus Automated Wiring for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AutomatedWiring/UI/SpelevatorPart_3_256.SpelevatorPart_3_256
-  - path: mPriority
-    value: 22
-  - path: mCoordinate
-    value:
+    mName: Recycle Automated Wiring
+    mDescription: Recycle 2500 surplus Automated Wiring for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/AutomatedWiring/UI/SpelevatorPart_3_256.SpelevatorPart_3_256
+    mPriority: 22
+    mCoordinate:
       X: 21
       Y: -3
-  - path: mParentTask
-    value: 2
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 2
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
       mAmountRange:
         LowerBound:
@@ -362,12 +273,9 @@ assets:
           Type: Exclusive
           Value: 51
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -381,24 +289,16 @@ assets:
 - id: Recycle_SpaceElevatorPart_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Modular Engines
-  - path: mDescription
-    value: Recycle 2500 surplus Modular Engines for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularEngine/UI/IconDesc_SpelevatorPart_4_256.IconDesc_SpelevatorPart_4_256
-  - path: mPriority
-    value: 21
-  - path: mCoordinate
-    value:
+    mName: Recycle Modular Engines
+    mDescription: Recycle 2500 surplus Modular Engines for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularEngine/UI/IconDesc_SpelevatorPart_4_256.IconDesc_SpelevatorPart_4_256
+    mPriority: 21
+    mCoordinate:
       X: 19
       Y: -4
-  - path: mParentTask
-    value: 4
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 4
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
       mAmountRange:
         LowerBound:
@@ -408,12 +308,9 @@ assets:
           Type: Exclusive
           Value: 51
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -427,25 +324,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Adaptive Control Units
-  - path: mDescription
-    value: Recycle 1250 surplus Adaptive Control Units for one Somersloop and two Mercer Spheres; repeat up to 50
+    mName: Recycle Adaptive Control Units
+    mDescription: Recycle 1250 surplus Adaptive Control Units for one Somersloop and two Mercer Spheres; repeat up to 50
       times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ControlSystem/UI/IconDesc_SpelevatorPart_5_256.IconDesc_SpelevatorPart_5_256
-  - path: mPriority
-    value: 20
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/ControlSystem/UI/IconDesc_SpelevatorPart_5_256.IconDesc_SpelevatorPart_5_256
+    mPriority: 20
+    mCoordinate:
       X: 21
       Y: -4
-  - path: mParentTask
-    value: 2
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 2
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
       mAmountRange:
         LowerBound:
@@ -455,12 +344,9 @@ assets:
           Type: Exclusive
           Value: 26
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -474,25 +360,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Magnetic Field Generators
-  - path: mDescription
-    value: Recycle 2500 surplus Magnetic Field Generators for one Somersloop and two Mercer Spheres; repeat up to
+    mName: Recycle Magnetic Field Generators
+    mDescription: Recycle 2500 surplus Magnetic Field Generators for one Somersloop and two Mercer Spheres; repeat up to
       50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/MagneticFieldGenerator/UI/IconDesc_MagneticFieldGenerator_256.IconDesc_MagneticFieldGenerator_256
-  - path: mPriority
-    value: 19
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/MagneticFieldGenerator/UI/IconDesc_MagneticFieldGenerator_256.IconDesc_MagneticFieldGenerator_256
+    mPriority: 19
+    mCoordinate:
       X: 19
       Y: -5
-  - path: mParentTask
-    value: 4
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 4
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_6.Desc_SpaceElevatorPart_6_C
       mAmountRange:
         LowerBound:
@@ -502,12 +380,9 @@ assets:
           Type: Exclusive
           Value: 51
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -521,25 +396,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_7
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Assembly Director Systems
-  - path: mDescription
-    value: Recycle 1250 surplus Assembly Director Systems for one Somersloop and two Mercer Spheres; repeat up to
+    mName: Recycle Assembly Director Systems
+    mDescription: Recycle 1250 surplus Assembly Director Systems for one Somersloop and two Mercer Spheres; repeat up to
       50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AssemblyControlUnit/UI/IconDesc_AssemblyDirectorSystem_256.IconDesc_AssemblyDirectorSystem_256
-  - path: mPriority
-    value: 18
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/AssemblyControlUnit/UI/IconDesc_AssemblyDirectorSystem_256.IconDesc_AssemblyDirectorSystem_256
+    mPriority: 18
+    mCoordinate:
       X: 21
       Y: -5
-  - path: mParentTask
-    value: 2
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 2
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_7.Desc_SpaceElevatorPart_7_C
       mAmountRange:
         LowerBound:
@@ -549,12 +416,9 @@ assets:
           Type: Exclusive
           Value: 26
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -568,25 +432,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_8
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Thermal Propulsion Rockets
-  - path: mDescription
-    value: Recycle 1250 surplus Thermal Propulsion Rockets for one Somersloop and two Mercer Spheres; repeat up
+    mName: Recycle Thermal Propulsion Rockets
+    mDescription: Recycle 1250 surplus Thermal Propulsion Rockets for one Somersloop and two Mercer Spheres; repeat up
       to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ThermalAntimatterPropulsionRocket/UI/IconDesc_ThermalPropulsionRocket_256.IconDesc_ThermalPropulsionRocket_256
-  - path: mPriority
-    value: 17
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/ThermalAntimatterPropulsionRocket/UI/IconDesc_ThermalPropulsionRocket_256.IconDesc_ThermalPropulsionRocket_256
+    mPriority: 17
+    mCoordinate:
       X: 21
       Y: -6
-  - path: mParentTask
-    value: 64
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 64
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_8.Desc_SpaceElevatorPart_8_C
       mAmountRange:
         LowerBound:
@@ -596,12 +452,9 @@ assets:
           Type: Exclusive
           Value: 26
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -615,24 +468,16 @@ assets:
 - id: Recycle_SpaceElevatorPart_9
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Nuclear Pasta
-  - path: mDescription
-    value: Recycle 1250 surplus Nuclear Pasta for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/NuclearPasta/UI/IconDesc_NuclearPasta_256.IconDesc_NuclearPasta_256
-  - path: mPriority
-    value: 16
-  - path: mCoordinate
-    value:
+    mName: Recycle Nuclear Pasta
+    mDescription: Recycle 1250 surplus Nuclear Pasta for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/NuclearPasta/UI/IconDesc_NuclearPasta_256.IconDesc_NuclearPasta_256
+    mPriority: 16
+    mCoordinate:
       X: 19
       Y: -6
-  - path: mParentTask
-    value: 128
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 128
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_9.Desc_SpaceElevatorPart_9_C
       mAmountRange:
         LowerBound:
@@ -642,12 +487,9 @@ assets:
           Type: Exclusive
           Value: 26
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -661,25 +503,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_10
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Biochemical Sculptors
-  - path: mDescription
-    value: Recycle 1000 surplus Biochemical Sculptors for one Somersloop and two Mercer Spheres; repeat up to 50
+    mName: Recycle Biochemical Sculptors
+    mDescription: Recycle 1000 surplus Biochemical Sculptors for one Somersloop and two Mercer Spheres; repeat up to 50
       times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/BiochemicalSculptor/UI/IconDesc_BiochemicalSculptor_256.IconDesc_BiochemicalSculptor_256
-  - path: mPriority
-    value: 15
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/BiochemicalSculptor/UI/IconDesc_BiochemicalSculptor_256.IconDesc_BiochemicalSculptor_256
+    mPriority: 15
+    mCoordinate:
       X: 19
       Y: -7
-  - path: mParentTask
-    value: 128
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 128
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_10.Desc_SpaceElevatorPart_10_C
       mAmountRange:
         LowerBound:
@@ -689,12 +523,9 @@ assets:
           Type: Exclusive
           Value: 21
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -708,25 +539,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_11
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle Ballistic Warp Drives
-  - path: mDescription
-    value: Recycle 1000 surplus Ballistic Warp Drives for one Somersloop and two Mercer Spheres; repeat up to 50
+    mName: Recycle Ballistic Warp Drives
+    mDescription: Recycle 1000 surplus Ballistic Warp Drives for one Somersloop and two Mercer Spheres; repeat up to 50
       times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/BallisticWarpdrive/UI/IconDesc_BallisticWarpDrive_256.IconDesc_BallisticWarpDrive_256
-  - path: mPriority
-    value: 14
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/BallisticWarpdrive/UI/IconDesc_BallisticWarpDrive_256.IconDesc_BallisticWarpDrive_256
+    mPriority: 14
+    mCoordinate:
       X: 20
       Y: -7
-  - path: mParentTask
-    value: 8
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 8
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_11.Desc_SpaceElevatorPart_11_C
       mAmountRange:
         LowerBound:
@@ -736,12 +559,9 @@ assets:
           Type: Exclusive
           Value: 21
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
@@ -755,25 +575,17 @@ assets:
 - id: Recycle_SpaceElevatorPart_12
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Recycle AI Expansion Servers
-  - path: mDescription
-    value: Recycle 1000 surplus AI Expansion Servers for one Somersloop and two Mercer Spheres; repeat up to 50
+    mName: Recycle AI Expansion Servers
+    mDescription: Recycle 1000 surplus AI Expansion Servers for one Somersloop and two Mercer Spheres; repeat up to 50
       times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AIExpansion/_UI/IconDesc_AIExpension_256.IconDesc_AIExpension_256
-  - path: mPriority
-    value: 13
-  - path: mCoordinate
-    value:
+    mIcon: /Game/FactoryGame/Resource/Parts/AIExpansion/_UI/IconDesc_AIExpension_256.IconDesc_AIExpension_256
+    mPriority: 13
+    mCoordinate:
       X: 21
       Y: -7
-  - path: mParentTask
-    value: 64
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 64
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_12.Desc_SpaceElevatorPart_12_C
       mAmountRange:
         LowerBound:
@@ -783,12 +595,9 @@ assets:
           Type: Exclusive
           Value: 21
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C

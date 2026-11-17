@@ -3,23 +3,16 @@ assets:
 - id: Task_HazardousLogistics
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Hazardous Logistics
-  - path: mDescription
-    value: License Faxit handling contracts for radioactive fuel and nuclear waste.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/IodineInfusedFilter/UI/IconDesc_HazmatFilter_64.IconDesc_HazmatFilter_64
-  - path: mPriority
-    value: 30
-  - path: mTags
-    value:
+    mName: Hazardous Logistics
+    mDescription: License Faxit handling contracts for radioactive fuel and nuclear waste.
+    mIcon: /Game/FactoryGame/Resource/Parts/IodineInfusedFilter/UI/IconDesc_HazmatFilter_64.IconDesc_HazmatFilter_64
+    mPriority: 30
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -20
       Y: -1
-  - path: mCosts
-    value:
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/IodineInfusedFilter/Desc_HazmatFilter.Desc_HazmatFilter_C
       Amount: 50
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
@@ -29,10 +22,8 @@ assets:
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_EndGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_EndGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -43,24 +34,16 @@ assets:
 - id: Hazard_UraniumFuel
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Uranium Fuel Logistics
-  - path: mDescription
-    value: Transfer 250 Uranium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/NuclearFuelRod/UI/IconDesc_NuclearFuelRod_64.IconDesc_NuclearFuelRod_64
-  - path: mPriority
-    value: 29
-  - path: mCoordinate
-    value:
+    mName: Uranium Fuel Logistics
+    mDescription: Transfer 250 Uranium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/NuclearFuelRod/UI/IconDesc_NuclearFuelRod_64.IconDesc_NuclearFuelRod_64
+    mPriority: 29
+    mCoordinate:
       X: -21
       Y: -2
-  - path: mParentTask
-    value: 128
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 128
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C
       mAmountRange:
         LowerBound:
@@ -70,20 +53,15 @@ assets:
           Type: Exclusive
           Value: 6
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_EndGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_EndGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -96,24 +74,16 @@ assets:
 - id: Hazard_UraniumWaste
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Uranium Waste Logistics
-  - path: mDescription
-    value: Transfer 5000 Uranium Waste for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/NuclearWaste/UI/IconDesc_NuclearWaste_64.IconDesc_NuclearWaste_64
-  - path: mPriority
-    value: 28
-  - path: mCoordinate
-    value:
+    mName: Uranium Waste Logistics
+    mDescription: Transfer 5000 Uranium Waste for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/NuclearWaste/UI/IconDesc_NuclearWaste_64.IconDesc_NuclearWaste_64
+    mPriority: 28
+    mCoordinate:
       X: -20
       Y: -2
-  - path: mParentTask
-    value: 8
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 8
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_NuclearWaste.Desc_NuclearWaste_C
       mAmountRange:
         LowerBound:
@@ -123,20 +93,15 @@ assets:
           Type: Exclusive
           Value: 101
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_EndGame
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_EndGame
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -149,24 +114,16 @@ assets:
 - id: Hazard_PlutoniumFuel
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Plutonium Fuel Logistics
-  - path: mDescription
-    value: Transfer 100 Plutonium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/PlutoniumFuelRods/UI/IconDesc_PlutoniumFuelRod_64.IconDesc_PlutoniumFuelRod_64
-  - path: mPriority
-    value: 27
-  - path: mCoordinate
-    value:
+    mName: Plutonium Fuel Logistics
+    mDescription: Transfer 100 Plutonium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/PlutoniumFuelRods/UI/IconDesc_PlutoniumFuelRod_64.IconDesc_PlutoniumFuelRod_64
+    mPriority: 27
+    mCoordinate:
       X: -19
       Y: -2
-  - path: mParentTask
-    value: 64
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 64
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/PlutoniumFuelRods/Desc_PlutoniumFuelRod.Desc_PlutoniumFuelRod_C
       mAmountRange:
         LowerBound:
@@ -176,20 +133,15 @@ assets:
           Type: Exclusive
           Value: 3
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_FoodCourt
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_FoodCourt
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -202,24 +154,16 @@ assets:
 - id: Hazard_PlutoniumWaste
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Plutonium Waste Logistics
-  - path: mDescription
-    value: Transfer 2500 Plutonium Waste for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/NuclearWaste/UI/IconDesc_PlutoniumWaste_64.IconDesc_PlutoniumWaste_64
-  - path: mPriority
-    value: 26
-  - path: mCoordinate
-    value:
+    mName: Plutonium Waste Logistics
+    mDescription: Transfer 2500 Plutonium Waste for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/NuclearWaste/UI/IconDesc_PlutoniumWaste_64.IconDesc_PlutoniumWaste_64
+    mPriority: 26
+    mCoordinate:
       X: -19
       Y: -3
-  - path: mParentTask
-    value: 8
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 8
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_PlutoniumWaste.Desc_PlutoniumWaste_C
       mAmountRange:
         LowerBound:
@@ -229,20 +173,15 @@ assets:
           Type: Exclusive
           Value: 51
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_FoodCourt
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_FoodCourt
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:
@@ -255,24 +194,16 @@ assets:
 - id: Hazard_FicsoniumFuel
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Ficsonium Fuel Logistics
-  - path: mDescription
-    value: Transfer 50 Ficsonium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/FicsoniumFuelRod/UI/IconDesc_FicsoniumFuelRod_64.IconDesc_FicsoniumFuelRod_64
-  - path: mPriority
-    value: 25
-  - path: mCoordinate
-    value:
+    mName: Ficsonium Fuel Logistics
+    mDescription: Transfer 50 Ficsonium Fuel Rods for one Somersloop and two Mercer Spheres; repeat up to 50 times.
+    mIcon: /Game/FactoryGame/Resource/Parts/FicsoniumFuelRod/UI/IconDesc_FicsoniumFuelRod_64.IconDesc_FicsoniumFuelRod_64
+    mPriority: 25
+    mCoordinate:
       X: -19
       Y: -4
-  - path: mParentTask
-    value: 8
-  - path: bIsEndless
-    value: true
-  - path: mPoolElements
-    value:
+    mParentTask: 8
+    bIsEndless: true
+    mPoolElements:
     - mItem: /Game/FactoryGame/Resource/Parts/FicsoniumFuelRod/Desc_FicsoniumFuelRod.Desc_FicsoniumFuelRod_C
       mAmountRange:
         LowerBound:
@@ -282,20 +213,15 @@ assets:
           Type: Exclusive
           Value: 2
       mRequiredTas: -1
-  - path: mMaxTasks
-    value: 50
-  - path: mAmountMultiplierCurve
-    value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
-  - path: mAbsolutMaxItemAmount
-    value:
+    mMaxTasks: 50
+    mAmountMultiplierCurve: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingCostMultiplier
+    mAbsolutMaxItemAmount:
       RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_RecyclingSolidAmountCap
   dependencies:
   - class: /Game/FactoryGame/AvailabilityDependencies/BP_GamePhaseReachedDependency.BP_GamePhaseReachedDependency_C
     properties:
-    - path: mGamePhase
-      value: EGP_Victory
-    - path: mOnlyAllowInSelectedPhase
-      value: false
+      mGamePhase: EGP_Victory
+      mOnlyAllowInSelectedPhase: false
   rewards:
   - class: /KPrivateCodeLib/Rewards/BP_DeliveryItemReward.BP_DeliveryItemReward_C
     properties:

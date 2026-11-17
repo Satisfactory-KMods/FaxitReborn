@@ -3,23 +3,16 @@ assets:
 - id: Gate_SolidCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Solid Calibration III
-  - path: mDescription
-    value: Validate solid packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Motor/UI/IconDesc_Engine_256.IconDesc_Engine_256
-  - path: mTags
-    value:
+    mName: Solid Calibration III
+    mDescription: Validate solid packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/Motor/UI/IconDesc_Engine_256.IconDesc_Engine_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -4
       Y: -5
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/Desc_SteelPlateReinforced.Desc_SteelPlateReinforced_C
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
@@ -34,23 +27,16 @@ assets:
 - id: Gate_SolidCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Solid Calibration IV
-  - path: mDescription
-    value: Validate solid packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/UI/IconDesc_HighSpeedConnector_256.IconDesc_HighSpeedConnector_256
-  - path: mTags
-    value:
+    mName: Solid Calibration IV
+    mDescription: Validate solid packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/UI/IconDesc_HighSpeedConnector_256.IconDesc_HighSpeedConnector_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -5
       Y: -6
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
       Amount: 25
     - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
@@ -65,23 +51,16 @@ assets:
 - id: Gate_SolidCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Solid Calibration V
-  - path: mDescription
-    value: Validate solid packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/CrystalOscillator/UI/IconDesc_CrystalOscillator_256.IconDesc_CrystalOscillator_256
-  - path: mTags
-    value:
+    mName: Solid Calibration V
+    mDescription: Validate solid packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/CrystalOscillator/UI/IconDesc_CrystalOscillator_256.IconDesc_CrystalOscillator_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -6
       Y: -7
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
       Amount: 190
     - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
@@ -96,23 +75,16 @@ assets:
 - id: Gate_SolidCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Solid Calibration VI
-  - path: mDescription
-    value: Certify solid recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Solid Calibration VI
+    mDescription: Certify solid recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -7
       Y: -8
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
       Amount: 30
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
@@ -127,23 +99,16 @@ assets:
 - id: Gate_FluidCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Fluid Calibration III
-  - path: mDescription
-    value: Validate fluid packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/UI/IconDesc_HighSpeedConnector_256.IconDesc_HighSpeedConnector_256
-  - path: mTags
-    value:
+    mName: Fluid Calibration III
+    mDescription: Validate fluid packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/UI/IconDesc_HighSpeedConnector_256.IconDesc_HighSpeedConnector_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 4
       Y: -6
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
       Amount: 25
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
@@ -158,23 +123,16 @@ assets:
 - id: Gate_FluidCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Fluid Calibration IV
-  - path: mDescription
-    value: Validate fluid packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
-  - path: mTags
-    value:
+    mName: Fluid Calibration IV
+    mDescription: Validate fluid packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 5
       Y: -7
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Plastic/Desc_Plastic.Desc_Plastic_C
       Amount: 190
     - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
@@ -189,23 +147,16 @@ assets:
 - id: Gate_FluidCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Fluid Calibration V
-  - path: mDescription
-    value: Validate fluid packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
-  - path: mTags
-    value:
+    mName: Fluid Calibration V
+    mDescription: Validate fluid packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 6
       Y: -8
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
       Amount: 40
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
@@ -220,23 +171,16 @@ assets:
 - id: Gate_FluidCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Fluid Calibration VI
-  - path: mDescription
-    value: Certify fluid recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
-  - path: mTags
-    value:
+    mName: Fluid Calibration VI
+    mDescription: Certify fluid recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 7
       Y: -9
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
       Amount: 40
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
@@ -251,23 +195,16 @@ assets:
 - id: Gate_DeliveryCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Delivery Calibration III
-  - path: mDescription
-    value: Validate delivery packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
-  - path: mTags
-    value:
+    mName: Delivery Calibration III
+    mDescription: Validate delivery packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/Plastic/UI/IconDesc_Plastic_256.IconDesc_Plastic_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -4
       Y: -7
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Plastic/Desc_Plastic.Desc_Plastic_C
       Amount: 190
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
@@ -282,23 +219,16 @@ assets:
 - id: Gate_DeliveryCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Delivery Calibration IV
-  - path: mDescription
-    value: Validate delivery packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Delivery Calibration IV
+    mDescription: Validate delivery packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -5
       Y: -8
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
       Amount: 30
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
@@ -313,23 +243,16 @@ assets:
 - id: Gate_DeliveryCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Delivery Calibration V
-  - path: mDescription
-    value: Validate delivery packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Delivery Calibration V
+    mDescription: Validate delivery packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -6
       Y: -9
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
       Amount: 25
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
@@ -344,23 +267,16 @@ assets:
 - id: Gate_DeliveryCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Delivery Calibration VI
-  - path: mDescription
-    value: Certify automated recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
-  - path: mTags
-    value:
+    mName: Delivery Calibration VI
+    mDescription: Certify automated recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -7
       Y: -10
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
@@ -375,23 +291,16 @@ assets:
 - id: Gate_TerminalCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Terminal Calibration III
-  - path: mDescription
-    value: Validate remote packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
-  - path: mTags
-    value:
+    mName: Terminal Calibration III
+    mDescription: Validate remote packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 4
       Y: -8
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
       Amount: 40
     - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
@@ -406,23 +315,16 @@ assets:
 - id: Gate_TerminalCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Terminal Calibration IV
-  - path: mDescription
-    value: Validate remote packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Terminal Calibration IV
+    mDescription: Validate remote packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 5
       Y: -9
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
       Amount: 40
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
@@ -437,23 +339,16 @@ assets:
 - id: Gate_TerminalCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Terminal Calibration V
-  - path: mDescription
-    value: Validate remote packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Terminal Calibration V
+    mDescription: Validate remote packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 6
       Y: -10
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
       Amount: 30
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
@@ -468,23 +363,16 @@ assets:
 - id: Gate_TerminalCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Terminal Calibration VI
-  - path: mDescription
-    value: Certify remote recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AluminumCasing/UI/IconDesc_AluminiumCasing_256.IconDesc_AluminiumCasing_256
-  - path: mTags
-    value:
+    mName: Terminal Calibration VI
+    mDescription: Certify remote recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/AluminumCasing/UI/IconDesc_AluminiumCasing_256.IconDesc_AluminiumCasing_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 7
       Y: -11
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
       Amount: 150
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -499,23 +387,16 @@ assets:
 - id: Gate_BackboneCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Backbone Calibration III
-  - path: mDescription
-    value: Validate backbone packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Backbone Calibration III
+    mDescription: Validate backbone packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -4
       Y: -9
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
       Amount: 25
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
@@ -530,23 +411,16 @@ assets:
 - id: Gate_BackboneCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Backbone Calibration IV
-  - path: mDescription
-    value: Validate backbone packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
-  - path: mTags
-    value:
+    mName: Backbone Calibration IV
+    mDescription: Validate backbone packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/AIlimiter/UI/IconDesc_AILimiter_256.IconDesc_AILimiter_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -5
       Y: -10
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
       Amount: 60
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
@@ -561,23 +435,16 @@ assets:
 - id: Gate_BackboneCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Backbone Calibration V
-  - path: mDescription
-    value: Validate backbone packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
-  - path: mTags
-    value:
+    mName: Backbone Calibration V
+    mDescription: Validate backbone packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -6
       Y: -11
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
       Amount: 15
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
@@ -592,23 +459,16 @@ assets:
 - id: Gate_BackboneCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Backbone Calibration VI
-  - path: mDescription
-    value: Certify backbone recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
-  - path: mTags
-    value:
+    mName: Backbone Calibration VI
+    mDescription: Certify backbone recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -7
       Y: -12
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
       Amount: 120
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
@@ -623,23 +483,16 @@ assets:
 - id: Gate_MediumDriveCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Medium Disk Calibration III
-  - path: mDescription
-    value: Validate medium-disk packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
-  - path: mTags
-    value:
+    mName: Medium Disk Calibration III
+    mDescription: Validate medium-disk packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 4
       Y: -10
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
       Amount: 30
     - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
@@ -654,23 +507,16 @@ assets:
 - id: Gate_MediumDriveCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Medium Disk Calibration IV
-  - path: mDescription
-    value: Validate medium-disk packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
-  - path: mTags
-    value:
+    mName: Medium Disk Calibration IV
+    mDescription: Validate medium-disk packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 5
       Y: -11
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
       Amount: 25
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
@@ -685,23 +531,16 @@ assets:
 - id: Gate_MediumDriveCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Medium Disk Calibration V
-  - path: mDescription
-    value: Validate medium-disk packet buffering.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
-  - path: mTags
-    value:
+    mName: Medium Disk Calibration V
+    mDescription: Validate medium-disk packet buffering.
+    mIcon: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 6
       Y: -12
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
       Amount: 20
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -716,23 +555,16 @@ assets:
 - id: Gate_MediumDriveCalibration_6
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Medium Disk Calibration VI
-  - path: mDescription
-    value: Certify medium-disk recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
-  - path: mTags
-    value:
+    mName: Medium Disk Calibration VI
+    mDescription: Certify medium-disk recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 7
       Y: -13
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
       Amount: 80
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -747,23 +579,16 @@ assets:
 - id: Gate_LargeDriveCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Large Disk Calibration III
-  - path: mDescription
-    value: Validate large-disk packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
-  - path: mTags
-    value:
+    mName: Large Disk Calibration III
+    mDescription: Validate large-disk packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -4
       Y: -11
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
       Amount: 25
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -778,23 +603,16 @@ assets:
 - id: Gate_LargeDriveCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Large Disk Calibration IV
-  - path: mDescription
-    value: Validate large-disk packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
-  - path: mTags
-    value:
+    mName: Large Disk Calibration IV
+    mDescription: Validate large-disk packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/Battery/UI/IconDesc_Battery_256.IconDesc_Battery_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -5
       Y: -12
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
       Amount: 60
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -809,23 +627,16 @@ assets:
 - id: Gate_LargeDriveCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Large Disk Calibration V
-  - path: mDescription
-    value: Certify large-disk recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AluminumCasing/UI/IconDesc_AluminiumCasing_256.IconDesc_AluminiumCasing_256
-  - path: mTags
-    value:
+    mName: Large Disk Calibration V
+    mDescription: Certify large-disk recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/AluminumCasing/UI/IconDesc_AluminiumCasing_256.IconDesc_AluminiumCasing_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -6
       Y: -13
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
       Amount: 200
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -840,23 +651,16 @@ assets:
 - id: Gate_HugeDriveCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Huge Disk Calibration III
-  - path: mDescription
-    value: Validate huge-disk packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
-  - path: mTags
-    value:
+    mName: Huge Disk Calibration III
+    mDescription: Validate huge-disk packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 4
       Y: -12
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
       Amount: 60
     - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
@@ -871,23 +675,16 @@ assets:
 - id: Gate_HugeDriveCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Huge Disk Calibration IV
-  - path: mDescription
-    value: Validate huge-disk packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/AluminumPlate/UI/IconDesc_AluminiumSheet_256.IconDesc_AluminiumSheet_256
-  - path: mTags
-    value:
+    mName: Huge Disk Calibration IV
+    mDescription: Validate huge-disk packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/AluminumPlate/UI/IconDesc_AluminiumSheet_256.IconDesc_AluminiumSheet_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 5
       Y: -13
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
       Amount: 150
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -902,23 +699,16 @@ assets:
 - id: Gate_HugeDriveCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Huge Disk Calibration V
-  - path: mDescription
-    value: Certify huge-disk recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/UI/IconDesc_ElectromagneticControlRod_256.IconDesc_ElectromagneticControlRod_256
-  - path: mTags
-    value:
+    mName: Huge Disk Calibration V
+    mDescription: Certify huge-disk recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/UI/IconDesc_ElectromagneticControlRod_256.IconDesc_ElectromagneticControlRod_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 6
       Y: -14
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ElectromagneticControlRod/Desc_ElectromagneticControlRod.Desc_ElectromagneticControlRod_C
       Amount: 25
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -933,23 +723,16 @@ assets:
 - id: Gate_ThroughputCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Throughput Calibration III
-  - path: mDescription
-    value: Validate delivery throughput compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
-  - path: mTags
-    value:
+    mName: Throughput Calibration III
+    mDescription: Validate delivery throughput compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -4
       Y: -13
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
       Amount: 40
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
@@ -964,23 +747,16 @@ assets:
 - id: Gate_ThroughputCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Throughput Calibration IV
-  - path: mDescription
-    value: Validate delivery throughput routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/PressureConversionCube/UI/IconDesc_ConversionCube_256.IconDesc_ConversionCube_256
-  - path: mTags
-    value:
+    mName: Throughput Calibration IV
+    mDescription: Validate delivery throughput routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/PressureConversionCube/UI/IconDesc_ConversionCube_256.IconDesc_ConversionCube_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -5
       Y: -14
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/PressureConversionCube/Desc_PressureConversionCube.Desc_PressureConversionCube_C
       Amount: 10
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -995,23 +771,16 @@ assets:
 - id: Gate_ThroughputCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Throughput Calibration V
-  - path: mDescription
-    value: Certify delivery throughput recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/HeatSink/UI/IconDesc_Heatsink_256.IconDesc_Heatsink_256
-  - path: mTags
-    value:
+    mName: Throughput Calibration V
+    mDescription: Certify delivery throughput recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/HeatSink/UI/IconDesc_Heatsink_256.IconDesc_Heatsink_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: -6
       Y: -15
-  - path: mParentTask
-    value: 128
-  - path: mCosts
-    value:
+    mParentTask: 128
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlateReinforced/Desc_AluminumPlateReinforced.Desc_AluminumPlateReinforced_C
       Amount: 60
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -1026,23 +795,16 @@ assets:
 - id: Gate_OverflowCalibration_3
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Overflow Calibration III
-  - path: mDescription
-    value: Validate overflow packet compression.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/PressureConversionCube/UI/IconDesc_ConversionCube_256.IconDesc_ConversionCube_256
-  - path: mTags
-    value:
+    mName: Overflow Calibration III
+    mDescription: Validate overflow packet compression.
+    mIcon: /Game/FactoryGame/Resource/Parts/PressureConversionCube/UI/IconDesc_ConversionCube_256.IconDesc_ConversionCube_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 4
       Y: -14
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/PressureConversionCube/Desc_PressureConversionCube.Desc_PressureConversionCube_C
       Amount: 10
     - ItemClass: /Game/FactoryGame/Resource/Parts/CopperDust/Desc_CopperDust.Desc_CopperDust_C
@@ -1057,23 +819,16 @@ assets:
 - id: Gate_OverflowCalibration_4
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Overflow Calibration IV
-  - path: mDescription
-    value: Validate overflow packet routing.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/CoolingSystem/UI/IconDesc_CoolingSystem_256.IconDesc_CoolingSystem_256
-  - path: mTags
-    value:
+    mName: Overflow Calibration IV
+    mDescription: Validate overflow packet routing.
+    mIcon: /Game/FactoryGame/Resource/Parts/CoolingSystem/UI/IconDesc_CoolingSystem_256.IconDesc_CoolingSystem_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 5
       Y: -15
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CoolingSystem/Desc_CoolingSystem.Desc_CoolingSystem_C
       Amount: 40
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C
@@ -1088,23 +843,16 @@ assets:
 - id: Gate_OverflowCalibration_5
   class: /Script/KAPI.KAPIDeliveryTask
   properties:
-  - path: mName
-    value: Overflow Calibration V
-  - path: mDescription
-    value: Certify overflow recovery channel.
-  - path: mIcon
-    value: /Game/FactoryGame/Resource/Parts/CopperDust/UI/IconDesc_CopperDust_256.IconDesc_CopperDust_256
-  - path: mTags
-    value:
+    mName: Overflow Calibration V
+    mDescription: Certify overflow recovery channel.
+    mIcon: /Game/FactoryGame/Resource/Parts/CopperDust/UI/IconDesc_CopperDust_256.IconDesc_CopperDust_256
+    mTags:
     - KMods.Delivery.GateUnlock
-  - path: mCoordinate
-    value:
+    mCoordinate:
       X: 6
       Y: -16
-  - path: mParentTask
-    value: 64
-  - path: mCosts
-    value:
+    mParentTask: 64
+    mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/CopperDust/Desc_CopperDust.Desc_CopperDust_C
       Amount: 450
     - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_QuantumProcessor.Desc_TimeC_QuantumProcessor_C

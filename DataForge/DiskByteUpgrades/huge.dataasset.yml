@@ -5,36 +5,27 @@ assets:
   - id: Upgrade_DiskBytes_Huge_1
     class: /Script/KAPI.KAPIDeliveryTask
     properties:
-      - path: mName
-        value: "Huge Disk Bytes I"
-      - path: mDescription
-        value: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
-      - path: mIcon
-        value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
-      - path: mPriority
-        value: 81
-      - path: mCoordinate
-        value:
-          X: 2
-          Y: -9
-      - path: mParentTask
-        value: 2
-      - path: bRequireAllParents
-        value: true
-      - path: bIsEndless
-        value: false
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
-            Amount: 250
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
-            Amount: 350
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
-            Amount: 500
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
-            Amount: 650
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
-            Amount: 800
+      mName: "Huge Disk Bytes I"
+      mDescription: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
+      mIcon: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
+      mPriority: 81
+      mCoordinate:
+        X: 2
+        Y: -9
+      mParentTask: 2
+      bRequireAllParents: true
+      bIsEndless: false
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+          Amount: 250
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+          Amount: 350
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
+          Amount: 500
+        - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+          Amount: 650
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+          Amount: 800
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
@@ -42,44 +33,33 @@ assets:
         unlocks:
           - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
             properties:
-              - path: mCapacityType
-                value: DiskBytes
-              - path: mAmount
-                value: 20
+              mCapacityType: DiskBytes
+              mAmount: 20
 
   - id: Upgrade_DiskBytes_Huge_2
     class: /Script/KAPI.KAPIDeliveryTask
     properties:
-      - path: mName
-        value: "Huge Disk Bytes II"
-      - path: mDescription
-        value: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
-      - path: mIcon
-        value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
-      - path: mPriority
-        value: 81
-      - path: mCoordinate
-        value:
-          X: 3
-          Y: -10
-      - path: mParentTask
-        value: 64
-      - path: bRequireAllParents
-        value: true
-      - path: bIsEndless
-        value: false
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
-            Amount: 300
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
-            Amount: 450
-          - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
-            Amount: 600
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
-            Amount: 750
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
-            Amount: 900
+      mName: "Huge Disk Bytes II"
+      mDescription: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
+      mIcon: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
+      mPriority: 81
+      mCoordinate:
+        X: 3
+        Y: -10
+      mParentTask: 64
+      bRequireAllParents: true
+      bIsEndless: false
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+          Amount: 300
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
+          Amount: 450
+        - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
+          Amount: 600
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+          Amount: 750
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
+          Amount: 900
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
@@ -87,44 +67,33 @@ assets:
         unlocks:
           - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
             properties:
-              - path: mCapacityType
-                value: DiskBytes
-              - path: mAmount
-                value: 20
+              mCapacityType: DiskBytes
+              mAmount: 20
 
   - id: Upgrade_DiskBytes_Huge_3
     class: /Script/KAPI.KAPIDeliveryTask
     properties:
-      - path: mName
-        value: "Huge Disk Bytes III"
-      - path: mDescription
-        value: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
-      - path: mIcon
-        value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
-      - path: mPriority
-        value: 81
-      - path: mCoordinate
-        value:
-          X: 4
-          Y: -11
-      - path: mParentTask
-        value: 64
-      - path: bRequireAllParents
-        value: true
-      - path: bIsEndless
-        value: false
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
-            Amount: 350
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
-            Amount: 500
-          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
-            Amount: 650
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
-            Amount: 800
-          - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
-            Amount: 1000
+      mName: "Huge Disk Bytes III"
+      mDescription: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
+      mIcon: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
+      mPriority: 81
+      mCoordinate:
+        X: 4
+        Y: -11
+      mParentTask: 64
+      bRequireAllParents: true
+      bIsEndless: false
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
+          Amount: 350
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
+          Amount: 500
+        - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
+          Amount: 650
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
+          Amount: 800
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
+          Amount: 1000
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
@@ -132,44 +101,33 @@ assets:
         unlocks:
           - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
             properties:
-              - path: mCapacityType
-                value: DiskBytes
-              - path: mAmount
-                value: 20
+              mCapacityType: DiskBytes
+              mAmount: 20
 
   - id: Upgrade_DiskBytes_Huge_4
     class: /Script/KAPI.KAPIDeliveryTask
     properties:
-      - path: mName
-        value: "Huge Disk Bytes IV"
-      - path: mDescription
-        value: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
-      - path: mIcon
-        value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
-      - path: mPriority
-        value: 81
-      - path: mCoordinate
-        value:
-          X: 5
-          Y: -12
-      - path: mParentTask
-        value: 64
-      - path: bRequireAllParents
-        value: true
-      - path: bIsEndless
-        value: false
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
-            Amount: 400
-          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
-            Amount: 600
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
-            Amount: 750
-          - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
-            Amount: 900
-          - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
-            Amount: 1000
+      mName: "Huge Disk Bytes IV"
+      mDescription: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
+      mIcon: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
+      mPriority: 81
+      mCoordinate:
+        X: 5
+        Y: -12
+      mParentTask: 64
+      bRequireAllParents: true
+      bIsEndless: false
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
+          Amount: 400
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
+          Amount: 600
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
+          Amount: 750
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
+          Amount: 900
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
+          Amount: 1000
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
@@ -177,44 +135,33 @@ assets:
         unlocks:
           - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
             properties:
-              - path: mCapacityType
-                value: DiskBytes
-              - path: mAmount
-                value: 20
+              mCapacityType: DiskBytes
+              mAmount: 20
 
   - id: Upgrade_DiskBytes_Huge_5
     class: /Script/KAPI.KAPIDeliveryTask
     properties:
-      - path: mName
-        value: "Huge Disk Bytes V"
-      - path: mDescription
-        value: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
-      - path: mIcon
-        value: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
-      - path: mPriority
-        value: 81
-      - path: mCoordinate
-        value:
-          X: 6
-          Y: -13
-      - path: mParentTask
-        value: 64
-      - path: bRequireAllParents
-        value: true
-      - path: bIsEndless
-        value: false
-      - path: mCosts
-        value:
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
-            Amount: 500
-          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
-            Amount: 650
-          - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
-            Amount: 800
-          - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
-            Amount: 950
-          - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
-            Amount: 1000
+      mName: "Huge Disk Bytes V"
+      mDescription: "Increase every Faxit disk's base byte capacity by +20%. Bonuses add together; existing byte allocations are preserved."
+      mIcon: /KLib/Assets/Parts/NetworkHardDrives/UI/Icon_Faxit_DimensionalDrive_Mk4.Icon_Faxit_DimensionalDrive_Mk4
+      mPriority: 81
+      mCoordinate:
+        X: 6
+        Y: -13
+      mParentTask: 64
+      bRequireAllParents: true
+      bIsEndless: false
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+          Amount: 500
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
+          Amount: 650
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
+          Amount: 800
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumPlate/Desc_AluminumPlate.Desc_AluminumPlate_C
+          Amount: 950
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
+          Amount: 1000
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
         properties:
@@ -222,7 +169,5 @@ assets:
         unlocks:
           - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
             properties:
-              - path: mCapacityType
-                value: DiskBytes
-              - path: mAmount
-                value: 20
+              mCapacityType: DiskBytes
+              mAmount: 20
