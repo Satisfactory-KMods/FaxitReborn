@@ -8,5 +8,5 @@ Describe player-facing change.
 
 ## Check
 
-- [ ] `uv run --locked kdataforge-linter lint DataForge`
+- [ ] `kdf lint DataForge`
 - [ ] Faxit Reborn still disables itself when SatisfactoryPlus is installed.

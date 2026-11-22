@@ -52,13 +52,27 @@ jobs:
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "release_ready=$RELEASE_READY" >> "$GITHUB_OUTPUT"
 
-      - name: Lint KDataForge content
+      - name: Checkout canonical KDataForge validator
+        uses: actions/checkout@v4
+        with:
+          repository: Satisfactory-KMods/kdataforge-tools
+          ref: feat/kdataforge-authoring-qol
+          path: .ci/kdataforge-tools
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: .ci/kdataforge-tools
+
+      - name: Build kdf CLI
+        run: cargo build --manifest-path .ci/kdataforge-tools/Cargo.toml --locked --release --bin kdf
         shell: bash
-        run: |
-          mkdir -p "$RUNNER_TEMP/kdataforge-lint/FaxitReborn"
-          cp -R DataForge "$RUNNER_TEMP/kdataforge-lint/FaxitReborn/DataForge"
-          uv run --locked kdataforge-linter lint "$RUNNER_TEMP/kdataforge-lint" \
-            --format github
+
+      - name: Lint KDataForge content
+        run: .ci/kdataforge-tools/target/release/kdf lint DataForge --format github
+        shell: bash
 
       - name: Render committed changelog
         shell: bash

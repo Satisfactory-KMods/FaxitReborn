@@ -1,0 +1,3 @@
+[lint]
+schema_dirs = []
+allow_schema_override = false
