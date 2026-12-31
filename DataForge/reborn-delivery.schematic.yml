@@ -1,6 +1,6 @@
 type: schematic
 schematics:
-  - class: /Game/FactoryGame/Schematics/Progression/Schematic_1-3.Schematic_1-3_C
+  - class: /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
     register: false
     unlocks:
       - class: /KPrivateCodeLib/Unlocks/BP_DeliveryTaskUnlock.BP_DeliveryTaskUnlock_C

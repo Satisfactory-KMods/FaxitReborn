@@ -1,0 +1,406 @@
+type: dataasset
+assets:
+  - id: Task_Reborn_SteelFrameOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SteelFrameOrder.Name
+          source: Steel Frame Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SteelFrameOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SteelPlate/UI/IconDesc_SteelBeam_256.IconDesc_SteelBeam_256
+      - path: mPriority
+        value: 100
+      - path: mCoordinate
+        value:
+          X: 8
+          Y: 0
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrame/Desc_ModularFrame.Desc_ModularFrame_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_PipeOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_PipeOrder.Name
+          source: Pipe Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_PipeOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SteelPipe/UI/IconDesc_SteelPipe_256.IconDesc_SteelPipe_256
+      - path: mPriority
+        value: 99
+      - path: mCoordinate
+        value:
+          X: 9
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPipe/Desc_SteelPipe.Desc_SteelPipe_C
+            Amount: 500
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rotor/Desc_Rotor.Desc_Rotor_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_CableOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_CableOrder.Name
+          source: Cable Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_CableOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Production/TimeCrystal/ui/IconDesc_TimeC_Cable_256.IconDesc_TimeC_Cable_256
+      - path: mPriority
+        value: 98
+      - path: mCoordinate
+        value:
+          X: 10
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+            Amount: 300
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlateReinforced/Desc_IronPlateReinforced.Desc_IronPlateReinforced_C
+            Amount: 200
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_MotorOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_MotorOrder.Name
+          source: Motor Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_MotorOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/Motor/UI/IconDesc_Engine_256.IconDesc_Engine_256
+      - path: mPriority
+        value: 97
+      - path: mCoordinate
+        value:
+          X: 11
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
+            Amount: 50
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+            Amount: 200
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_BeamOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_BeamOrder.Name
+          source: Beam Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_BeamOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/UI/IconDesc_EncasedSteelBeam_256.IconDesc_EncasedSteelBeam_256
+      - path: mPriority
+        value: 96
+      - path: mCoordinate
+        value:
+          X: 12
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/Desc_SteelPlateReinforced.Desc_SteelPlateReinforced_C
+            Amount: 100
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 200
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_AutomationOrder
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_AutomationOrder.Name
+          source: Automation Order
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_AutomationOrder.Description
+          source: Deliver the requested parts to earn KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/AutomatedWiring/UI/SpelevatorPart_3_256.SpelevatorPart_3_256
+      - path: mPriority
+        value: 95
+      - path: mCoordinate
+        value:
+          X: 13
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_3.Desc_SpaceElevatorPart_3_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_2.Desc_SpaceElevatorPart_2_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_Tier3to4Supply
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Tier3to4Supply.Name
+          source: Tier 3 to 4 Supply
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Tier3to4Supply.Description
+          source: Repeat this supply order for more KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SteelPipe/UI/IconDesc_SteelPipe_256.IconDesc_SteelPipe_256
+      - path: mPriority
+        value: 94
+      - path: mCoordinate
+        value:
+          X: 14
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: bIsEndless
+        value: true
+      - path: mMaxPoolItems
+        value: 0
+      - path: mMaxTasks
+        value: -1
+      - path: mAmountMultiplierCurve
+        value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractMultiplier
+      - path: mAbsolutMaxItemAmount
+        value:
+          RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractAmountCap
+      - path: mPoolElements
+        value:
+          - mItem: /Game/FactoryGame/Resource/Parts/SteelPipe/Desc_SteelPipe.Desc_SteelPipe_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 250
+              UpperBound:
+                Type: Exclusive
+                Value: 251
+          - mItem: /Game/FactoryGame/Resource/Parts/ModularFrame/Desc_ModularFrame.Desc_ModularFrame_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 50
+              UpperBound:
+                Type: Exclusive
+                Value: 51
+          - mItem: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 100
+              UpperBound:
+                Type: Exclusive
+                Value: 101
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 1000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0

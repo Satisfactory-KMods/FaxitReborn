@@ -1,0 +1,13 @@
+type: curve
+curveType: float
+curves:
+  - id: ContractMultiplier
+    keys:
+      - time: 0
+        value: 1
+        interpMode: constant
+  - id: ContractAmountCap
+    keys:
+      - time: 0
+        value: 10000
+        interpMode: constant

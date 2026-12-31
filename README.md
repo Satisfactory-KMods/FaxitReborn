@@ -1,14 +1,20 @@
-# Faxit Reborn
+# FaxIt Reborn
 
-Faxit Reborn adds standalone Faxit network logistics for players who do not use SatisfactoryPlus.
+FaxIt Reborn adds standalone network logistics to Satisfactory. Use a Nexus, cables, and ports to move items, liquids, and gases around your factory.
 
-> **Important:** Faxit Reborn does not work with SatisfactoryPlus. Use one or the other, never both.
+## Get started
 
-> **Multiplayer:** Not tested yet.
+1. Complete **Basic Steel Production** at Tier 3 and research **Quartz Crystals** in the MAM.
+2. Open Delivery in the MAM and complete **FaxIt Foundation** with vanilla steel parts and Modular Frames.
+3. Craft the FaxIt parts you just unlocked and build your first Nexus, cables, and poles. Complete **Solid Transfer** to add ports. Add a server rack and blades as your storage needs grow.
+4. Unlock the **Delivery Uplink** at Tier 5 to supply orders from your network.
 
-Build a Faxit network to move items, fluids, and gases. Delivery tasks unlock faster transfers,
-more capacity, and repeatable Somersloop or Mercer Sphere rewards as you progress.
+## Deliveries and upgrades
 
-Install Faxit Reborn through Satisfactory Mod Manager. It installs required dependencies automatically.
+Work through the FaxIt and Alien tabs and the four progression phases. Three contracts pay for ten deliveries each. Seven supply and research orders can be repeated indefinitely. Every 1,000 KMods points earns one KMods Coupon.
 
-[View Faxit Reborn on ficsit.app](https://ficsit.app/mod/8JCBxpPz21Yari)
+Spend coupons in the **Upgrade Shop**. Each row has its own upgrade path for networks, bytes, solid transfer, fluid transfer, delivery speed, queue size, or delivery slots. The network starts with a 200-byte limit and can reach 6,500 bytes with upgrades.
+
+Install through Satisfactory Mod Manager. The FaxIt Reborn pack is disabled when SatisfactoryPlus is installed.
+
+[View FaxIt Reborn on ficsit.app](https://ficsit.app/mod/8JCBxpPz21Yari)

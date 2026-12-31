@@ -1,0 +1,518 @@
+type: cdo
+patches:
+  - target: /KPrivateCodeLib/SubSystem/Faxit/BP_KPCLFaxitSubsystem.BP_KPCLFaxitSubsystem_C
+    properties:
+      - path: mBaseByteLimit
+        value: 200
+      - path: mByteLimit
+        value: 200
+  - target: /KLib/Assets/Buildings/Faxit/Build_CS_Core.Build_CS_Core_C
+    properties:
+      - path: bProtectStockOnByteLimitReduction
+        value: true
+  - target: /KPrivateCodeLib/SubSystem/BP_KModsCouponSubsystem.BP_KModsCouponSubsystem_C
+    properties:
+      - path: mCouponStartPrice
+        value: 1000
+      - path: mCouponPriceFactor
+        value: 0
+      - path: mFirstGroupCouponPrice
+        value: 0
+      - path: mMinimumCouponPrice
+        value: 1000
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+    properties:
+      - path: mCostExemptItems
+        value:
+          - /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+  - target: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+    properties:
+      - path: mDisplayName
+        value:
+          ns: FaxitReborn
+          key: Recipe_FaxitReborn_KerrCrystal.ItemName
+          source: Kerr Crystal
+  - target: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk1.Desc_Faxit_DimensionalDrive_Mk1_C
+    properties:
+      - path: mDisplayName
+        value:
+          ns: FaxitReborn
+          key: Recipe_FaxitReborn_BladeMk1.ItemName
+          source: Blade Mk.1
+  - target: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk2.Desc_Faxit_DimensionalDrive_Mk2_C
+    properties:
+      - path: mDisplayName
+        value:
+          ns: FaxitReborn
+          key: Recipe_FaxitReborn_BladeMk2.ItemName
+          source: Blade Mk.2
+  - target: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk3.Desc_Faxit_DimensionalDrive_Mk3_C
+    properties:
+      - path: mDisplayName
+        value:
+          ns: FaxitReborn
+          key: Recipe_FaxitReborn_BladeMk3.ItemName
+          source: Blade Mk.3
+  - target: /KLib/Assets/Parts/NetworkHardDrives/Desc_Faxit_DimensionalDrive_Mk4.Desc_Faxit_DimensionalDrive_Mk4_C
+    properties:
+      - path: mDisplayName
+        value:
+          ns: FaxitReborn
+          key: Recipe_FaxitReborn_BladeMk4.ItemName
+          source: Blade Mk.4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ServerRackMk1
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Terminal
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DepotandSinkExport
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryUplink
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ServerRackMk2
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_NetworkTower
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PowerTowerNetwork
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_HUBandMAMAdapter
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PhotonicProcessor
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ServerRackMk3
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ServerRackMk4
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ElevatorAdapterandLinker
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DimensionalAssembler
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DataCableContract
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_KerrCrystalContract
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PhotonicProcessorContract
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_NetworkSupply
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_FaxIt
+    properties:
+      - path: mMenuPriority
+        value: 1
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_StrangeSamples
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ResonanceTest
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ShieldedContainment
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SignalProbe
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SphereStudy
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_LoopStudy
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FieldStabilizer
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PhaseLens
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ContainmentCore
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_EchoChamber
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FirstContactProtocol
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_LoopResearch
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SphereResearch
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Alien
+    properties:
+      - path: mMenuPriority
+        value: 2
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks2
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks3
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks4
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks5
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks6
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks8
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks10
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks13
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks16
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Networks20
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit400bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit700bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit1200bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit1700bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit2500bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit3500bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit4800bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ByteLimit6500bytes
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer60itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer120itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer180itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer240itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer360itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer480itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SolidTransfer600itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer75mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer120mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer165mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer210mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer255mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer285mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FluidTransfer300mmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySpeed30itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySpeed60itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySpeed120itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySpeed240itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySpeed480itemsmin
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryQueue1
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryQueue3
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryQueue5
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryQueue9
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliveryQueue13
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySlots1
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySlots2
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySlots3
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DeliverySlots5
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_UpgradeShop
+    properties:
+      - path: mMenuPriority
+        value: 3
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SteelFrameOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PipeOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_CableOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_MotorOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_BeamOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_AutomationOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Tier3to4Supply
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier3To4
+    properties:
+      - path: mMenuPriority
+        value: 4
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_PlasticsOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_CircuitOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_DriveOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_ComputerOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_HeavyFrameOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_BladeOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Tier5to6Supply
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier5To6
+    properties:
+      - path: mMenuPriority
+        value: 5
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_AluminumOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_RadioOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_CoolingOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SupercomputerOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FusedFrameOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_TurboOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Tier7to8Supply
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier7To8
+    properties:
+      - path: mMenuPriority
+        value: 6
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FicsiteOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_TimeCrystalOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_OscillatorOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_NeuralOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_SingularityOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FinalOrder
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_Tier9Supply
+    properties:
+      - path: mCategory
+        value: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+  - target: /KDataForge/Gen/FaxitReborn.Gen_FaxitReborn_Category_Tier9
+    properties:
+      - path: mMenuPriority
+        value: 7

@@ -1,0 +1,727 @@
+type: dataasset
+assets:
+  - id: Task_Reborn_StrangeSamples
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_StrangeSamples.Name
+          source: Strange Samples
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_StrangeSamples.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/ReanimatedSAM/UI/IconDesc_ReanimatedSam_256.IconDesc_ReanimatedSam_256
+      - path: mPriority
+        value: 100
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 0
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMIngot/Desc_SAMIngot.Desc_SAMIngot_C
+            Amount: 100
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rotor/Desc_Rotor.Desc_Rotor_C
+            Amount: 50
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_ActiveSAM.Research_Alien_ActiveSAM_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 1000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_ResonanceTest
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ResonanceTest.Name
+          source: Resonance Test
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ResonanceTest.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/ReanimatedSAM/UI/IconDesc_ReanimatedSam_256.IconDesc_ReanimatedSam_256
+      - path: mPriority
+        value: 99
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 1
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMIngot/Desc_SAMIngot.Desc_SAMIngot_C
+            Amount: 200
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_ActiveSAM.Research_Alien_ActiveSAM_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 1000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_ShieldedContainment
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ShieldedContainment.Name
+          source: Shielded Containment
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ShieldedContainment.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/UI/IconDesc_EncasedSteelBeam_256.IconDesc_EncasedSteelBeam_256
+      - path: mPriority
+        value: 98
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 2
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlateReinforced/Desc_SteelPlateReinforced.Desc_SteelPlateReinforced_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/QuartzCrystal/Desc_QuartzCrystal.Desc_QuartzCrystal_C
+            Amount: 200
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_SignalProbe
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SignalProbe.Name
+          source: Signal Probe
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SignalProbe.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Production/TimeCrystal/ui/IconDesc_TimeC_Cable_256.IconDesc_TimeC_Cable_256
+      - path: mPriority
+        value: 97
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 3
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Cable.Desc_TimeC_Cable_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMIngot/Desc_SAMIngot.Desc_SAMIngot_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_4-1.Schematic_4-1_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_ActiveSAM.Research_Alien_ActiveSAM_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_SphereStudy
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SphereStudy.Name
+          source: Sphere Study
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SphereStudy.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/CircuitBoard/UI/IconDesc_CircuitBoard_256.IconDesc_CircuitBoard_256
+      - path: mPriority
+        value: 96
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 4
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMIngot/Desc_SAMIngot.Desc_SAMIngot_C
+            Amount: 300
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_5-1.Schematic_5-1_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_ActiveSAM.Research_Alien_ActiveSAM_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 2000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_LoopStudy
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_LoopStudy.Name
+          source: Loop Study
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_LoopStudy.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/Computer/UI/IconDesc_Computer_256.IconDesc_Computer_256
+      - path: mPriority
+        value: 95
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 5
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_5-2.Schematic_5-2_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 3000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_FieldStabilizer
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FieldStabilizer.Name
+          source: Field Stabilizer
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FieldStabilizer.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/UI/IconDesc_ModularFrameHeavy_256.IconDesc_ModularFrameHeavy_256
+      - path: mPriority
+        value: 94
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 6
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C
+            Amount: 25
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 100
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_5-2.Schematic_5-2_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 3000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_PhaseLens
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_PhaseLens.Name
+          source: Phase Lens
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_PhaseLens.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Production/TimeCrystal/ui/IconDesc_TimeC_StabilizedTimeCrystal_256.IconDesc_TimeC_StabilizedTimeCrystal_256
+      - path: mPriority
+        value: 93
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 7
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_StabilizedTimeCrystal.Desc_TimeC_StabilizedTimeCrystal_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
+            Amount: 50
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-1.Schematic_7-1_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-1-1.Schematic_7-1-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+      - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+        properties:
+          - path: mTasks
+            value:
+              - /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_Task_Reborn_FaxItFoundation
+          - path: bRequireAllTasksCompleted
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 3000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_ContainmentCore
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ContainmentCore.Name
+          source: Containment Core
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ContainmentCore.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/RadioControlUnit/UI/IconDesc_RadioControlUnit_256.IconDesc_RadioControlUnit_256
+      - path: mPriority
+        value: 92
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 8
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameLightweight/Desc_ModularFrameLightweight.Desc_ModularFrameLightweight_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 300
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_8-2.Schematic_8-2_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-5.Schematic_7-5_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 4000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_EchoChamber
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_EchoChamber.Name
+          source: Echo Chamber
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_EchoChamber.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/ComputerQuantum/UI/IconDesc_QuantumComputer_256.IconDesc_QuantumComputer_256
+      - path: mPriority
+        value: 91
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 9
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 300
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_8-2.Schematic_8-2_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-5.Schematic_7-5_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 4000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_FirstContactProtocol
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FirstContactProtocol.Name
+          source: First Contact Protocol
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FirstContactProtocol.Description
+          source: Supply the requested parts for alien research.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SuperpositionOscillator/UI/IconDesc_SuperPositionOscillator_256.IconDesc_SuperPositionOscillator_256
+      - path: mPriority
+        value: 90
+      - path: mCoordinate
+        value:
+          X: 4
+          Y: 10
+      - path: mParentTask
+        value: 1
+      - path: mCosts
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/QuantumOscillator/Desc_QuantumOscillator.Desc_QuantumOscillator_C
+            Amount: 50
+          - ItemClass: /Game/FactoryGame/Resource/Parts/TimeCrystal/Desc_TimeCrystal.Desc_TimeCrystal_C
+            Amount: 200
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            Amount: 300
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_9-1.Schematic_9-1_C
+              - /Game/FactoryGame/Schematics/Research/AlienTech_RS/Research_Alien_SAMFluctuator.Research_Alien_SAMFluctuator_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_9-2.Schematic_9-2_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 5000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_LoopResearch
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_LoopResearch.Name
+          source: Loop Research
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_LoopResearch.Description
+          source: Repeat this alien research contract for more KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SAMFluctuator/UI/IconDesc_SamFluctuator_256.IconDesc_SamFluctuator_256
+      - path: mPriority
+        value: 89
+      - path: mCoordinate
+        value:
+          X: 5
+          Y: 9
+      - path: mParentTask
+        value: 2
+      - path: bIsEndless
+        value: true
+      - path: mMaxPoolItems
+        value: 0
+      - path: mMaxTasks
+        value: -1
+      - path: mAmountMultiplierCurve
+        value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractMultiplier
+      - path: mAbsolutMaxItemAmount
+        value:
+          RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractAmountCap
+      - path: mPoolElements
+        value:
+          - mItem: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 50
+              UpperBound:
+                Type: Exclusive
+                Value: 51
+          - mItem: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 10
+              UpperBound:
+                Type: Exclusive
+                Value: 11
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_8-2.Schematic_8-2_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-5.Schematic_7-5_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 3000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0
+  - id: Task_Reborn_SphereResearch
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SphereResearch.Name
+          source: Sphere Research
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SphereResearch.Description
+          source: Repeat this alien research contract for more KMods Coupons.
+      - path: mIcon
+        value: /Game/FactoryGame/Resource/Parts/SAMFluctuator/UI/IconDesc_SamFluctuator_256.IconDesc_SamFluctuator_256
+      - path: mPriority
+        value: 88
+      - path: mCoordinate
+        value:
+          X: 5
+          Y: 7
+      - path: mParentTask
+        value: 2
+      - path: bIsEndless
+        value: true
+      - path: mMaxPoolItems
+        value: 0
+      - path: mMaxTasks
+        value: -1
+      - path: mAmountMultiplierCurve
+        value: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractMultiplier
+      - path: mAbsolutMaxItemAmount
+        value:
+          RF_SOLID: /KDataForge/GenAssets/FaxitReborn.Gen_FaxitReborn_ContractAmountCap
+      - path: mPoolElements
+        value:
+          - mItem: /Game/FactoryGame/Resource/Parts/SAMFluctuator/Desc_SAMFluctuator.Desc_SAMFluctuator_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 100
+              UpperBound:
+                Type: Exclusive
+                Value: 101
+          - mItem: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
+            mRequiredTas: -1
+            bAlwaysRequired: true
+            mAmountStep: 1
+            mAmountRange:
+              LowerBound:
+                Type: Inclusive
+                Value: 50
+              UpperBound:
+                Type: Exclusive
+                Value: 51
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-1.Schematic_7-1_C
+              - /Game/FactoryGame/Schematics/Progression/Schematic_7-1-1.Schematic_7-1-1_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryKModsPointReward.BP_DeliveryKModsPointReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 0
+          - path: mBasePoints
+            value: 3000
+          - path: mGrowthPerCompletion
+            value: 0
+          - path: mMaxGrowth
+            value: 0

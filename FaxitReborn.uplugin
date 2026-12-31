@@ -22,7 +22,7 @@
 		},
 		{
 			"Name": "KDataForge",
-			"SemVersion": ">=2026.3.485",
+			"SemVersion": ">=9999.9.9",
 			"Enabled": true
 		},
 		{
@@ -32,7 +32,7 @@
 		},
 		{
 			"Name": "KPrivateCodeLib",
-			"SemVersion": ">=2026.3.489",
+			"SemVersion": ">=9999.9.9",
 			"Enabled": true
 		},
 		{

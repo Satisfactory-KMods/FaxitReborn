@@ -70,6 +70,8 @@ def blocked_release_dependencies(path: Path) -> list[str]:
         dependency
         for dependency in RELEASE_DEPENDENCIES
         if not isinstance(versions.get(dependency), str) or "9999.9.9" in versions[dependency]
+        # A strict lower bound is provisional until the first supporting library release is known.
+        or (dependency in {"KDataForge", "KPrivateCodeLib"} and not versions[dependency].startswith(">="))
     )
 
 

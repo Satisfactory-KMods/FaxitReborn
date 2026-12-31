@@ -1,0 +1,2174 @@
+type: dataasset
+assets:
+  - id: Task_Reborn_Networks2
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks2.Name
+          source: Networks 2
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks2.Description
+          source: Upgrade networks to 2.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 100
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 0
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks3
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks3.Name
+          source: Networks 3
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks3.Description
+          source: Upgrade networks to 3.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 99
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks4
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks4.Name
+          source: Networks 4
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks4.Description
+          source: Upgrade networks to 4.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 98
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks5
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks5.Name
+          source: Networks 5
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks5.Description
+          source: Upgrade networks to 5.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 97
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks6
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks6.Name
+          source: Networks 6
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks6.Description
+          source: Upgrade networks to 6.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 96
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks8
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks8.Name
+          source: Networks 8
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks8.Description
+          source: Upgrade networks to 8.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 95
+      - path: mCoordinate
+        value:
+          X: 25
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 4
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 2
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks10
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks10.Name
+          source: Networks 10
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks10.Description
+          source: Upgrade networks to 10.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 94
+      - path: mCoordinate
+        value:
+          X: 26
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 2
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks13
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks13.Name
+          source: Networks 13
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks13.Description
+          source: Upgrade networks to 13.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 93
+      - path: mCoordinate
+        value:
+          X: 27
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 6
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 3
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks16
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks16.Name
+          source: Networks 16
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks16.Description
+          source: Upgrade networks to 16.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 92
+      - path: mCoordinate
+        value:
+          X: 28
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 7
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 3
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_Networks20
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks20.Name
+          source: Networks 20
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_Networks20.Description
+          source: Upgrade networks to 20.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 91
+      - path: mCoordinate
+        value:
+          X: 29
+          Y: 0
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 9
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 4
+              - path: mCapacityType
+                value: Network
+  - id: Task_Reborn_ByteLimit400bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit400bytes.Name
+          source: Byte Limit 400 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit400bytes.Description
+          source: Upgrade byte limit to 400 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 90
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 1
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 200
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit700bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit700bytes.Name
+          source: Byte Limit 700 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit700bytes.Description
+          source: Upgrade byte limit to 700 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 89
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 300
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit1200bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit1200bytes.Name
+          source: Byte Limit 1200 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit1200bytes.Description
+          source: Upgrade byte limit to 1200 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 88
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 500
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit1700bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit1700bytes.Name
+          source: Byte Limit 1700 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit1700bytes.Description
+          source: Upgrade byte limit to 1700 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 87
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 4
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 500
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit2500bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit2500bytes.Name
+          source: Byte Limit 2500 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit2500bytes.Description
+          source: Upgrade byte limit to 2500 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 86
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 800
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit3500bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit3500bytes.Name
+          source: Byte Limit 3500 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit3500bytes.Description
+          source: Upgrade byte limit to 3500 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 85
+      - path: mCoordinate
+        value:
+          X: 25
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 6
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1000
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit4800bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit4800bytes.Name
+          source: Byte Limit 4800 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit4800bytes.Description
+          source: Upgrade byte limit to 4800 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 84
+      - path: mCoordinate
+        value:
+          X: 26
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 8
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1300
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_ByteLimit6500bytes
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit6500bytes.Name
+          source: Byte Limit 6500 bytes
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_ByteLimit6500bytes.Description
+          source: Upgrade byte limit to 6500 bytes.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 83
+      - path: mCoordinate
+        value:
+          X: 27
+          Y: 1
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 10
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitCapaUnlock.BP_FaxitCapaUnlock_C
+            properties:
+              - path: mAmount
+                value: 1700
+              - path: mCapacityType
+                value: ByteLimit
+  - id: Task_Reborn_SolidTransfer60itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer60itemsmin.Name
+          source: Solid Transfer 60 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer60itemsmin.Description
+          source: Upgrade solid transfer to 60 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 82
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 2
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer120itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer120itemsmin.Name
+          source: Solid Transfer 120 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer120itemsmin.Description
+          source: Upgrade solid transfer to 120 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 81
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 60
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer180itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer180itemsmin.Name
+          source: Solid Transfer 180 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer180itemsmin.Description
+          source: Upgrade solid transfer to 180 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 80
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 60
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer240itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer240itemsmin.Name
+          source: Solid Transfer 240 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer240itemsmin.Description
+          source: Upgrade solid transfer to 240 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 79
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 4
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 60
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer360itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer360itemsmin.Name
+          source: Solid Transfer 360 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer360itemsmin.Description
+          source: Upgrade solid transfer to 360 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 78
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 120
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer480itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer480itemsmin.Name
+          source: Solid Transfer 480 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer480itemsmin.Description
+          source: Upgrade solid transfer to 480 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 77
+      - path: mCoordinate
+        value:
+          X: 25
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 6
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 120
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_SolidTransfer600itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer600itemsmin.Name
+          source: Solid Transfer 600 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_SolidTransfer600itemsmin.Description
+          source: Upgrade solid transfer to 600 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 76
+      - path: mCoordinate
+        value:
+          X: 26
+          Y: 2
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 8
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 120
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: false
+  - id: Task_Reborn_FluidTransfer75mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer75mmin.Name
+          source: Fluid Transfer 75 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer75mmin.Description
+          source: Upgrade fluid transfer to 75 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 75
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 3
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer120mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer120mmin.Name
+          source: Fluid Transfer 120 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer120mmin.Description
+          source: Upgrade fluid transfer to 120 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 74
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer165mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer165mmin.Name
+          source: Fluid Transfer 165 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer165mmin.Description
+          source: Upgrade fluid transfer to 165 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 73
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer210mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer210mmin.Name
+          source: Fluid Transfer 210 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer210mmin.Description
+          source: Upgrade fluid transfer to 210 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 72
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 4
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer255mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer255mmin.Name
+          source: Fluid Transfer 255 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer255mmin.Description
+          source: Upgrade fluid transfer to 255 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 71
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 45000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer285mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer285mmin.Name
+          source: Fluid Transfer 285 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer285mmin.Description
+          source: Upgrade fluid transfer to 285 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 70
+      - path: mCoordinate
+        value:
+          X: 25
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 6
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 30000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_FluidTransfer300mmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer300mmin.Name
+          source: Fluid Transfer 300 m³/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_FluidTransfer300mmin.Description
+          source: Upgrade fluid transfer to 300 m³/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 69
+      - path: mCoordinate
+        value:
+          X: 26
+          Y: 3
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 8
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 15000
+              - path: mSpeedType
+                value: Transfer
+              - path: bIsFluid
+                value: true
+  - id: Task_Reborn_DeliverySpeed30itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed30itemsmin.Name
+          source: Transfer Speed 30 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed30itemsmin.Description
+          source: Increase transfer speed to 30 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 68
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 4
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 15
+              - path: mSpeedType
+                value: Delivery
+  - id: Task_Reborn_DeliverySpeed60itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed60itemsmin.Name
+          source: Transfer Speed 60 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed60itemsmin.Description
+          source: Increase transfer speed to 60 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 67
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 4
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 30
+              - path: mSpeedType
+                value: Delivery
+  - id: Task_Reborn_DeliverySpeed120itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed120itemsmin.Name
+          source: Transfer Speed 120 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed120itemsmin.Description
+          source: Increase transfer speed to 120 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 66
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 4
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 4
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 60
+              - path: mSpeedType
+                value: Delivery
+  - id: Task_Reborn_DeliverySpeed240itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed240itemsmin.Name
+          source: Transfer Speed 240 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed240itemsmin.Description
+          source: Increase transfer speed to 240 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 65
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 4
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 6
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 120
+              - path: mSpeedType
+                value: Delivery
+  - id: Task_Reborn_DeliverySpeed480itemsmin
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed480itemsmin.Name
+          source: Transfer Speed 480 items/min
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySpeed480itemsmin.Description
+          source: Increase transfer speed to 480 items/min.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 64
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 4
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 8
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_FaxitSpeedUnlock.BP_FaxitSpeedUnlock_C
+            properties:
+              - path: mAmount
+                value: 240
+              - path: mSpeedType
+                value: Delivery
+  - id: Task_Reborn_DeliveryQueue1
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue1.Name
+          source: Queue Capacity +1
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue1.Description
+          source: Add 1 queue slot.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 63
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 5
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverQueueSlot.BP_DeliverQueueSlot_C
+            properties:
+              - path: mAmount
+                value: 1
+  - id: Task_Reborn_DeliveryQueue3
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue3.Name
+          source: Queue Capacity +3
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue3.Description
+          source: Add 3 queue slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 62
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 5
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 2
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverQueueSlot.BP_DeliverQueueSlot_C
+            properties:
+              - path: mAmount
+                value: 2
+  - id: Task_Reborn_DeliveryQueue5
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue5.Name
+          source: Queue Capacity +5
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue5.Description
+          source: Add 5 queue slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 61
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 5
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverQueueSlot.BP_DeliverQueueSlot_C
+            properties:
+              - path: mAmount
+                value: 2
+  - id: Task_Reborn_DeliveryQueue9
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue9.Name
+          source: Queue Capacity +9
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue9.Description
+          source: Add 9 queue slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 60
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 5
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverQueueSlot.BP_DeliverQueueSlot_C
+            properties:
+              - path: mAmount
+                value: 4
+  - id: Task_Reborn_DeliveryQueue13
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue13.Name
+          source: Queue Capacity +13
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliveryQueue13.Description
+          source: Add 13 queue slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 59
+      - path: mCoordinate
+        value:
+          X: 24
+          Y: 5
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 7
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverQueueSlot.BP_DeliverQueueSlot_C
+            properties:
+              - path: mAmount
+                value: 4
+  - id: Task_Reborn_DeliverySlots1
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots1.Name
+          source: Contract Slots +1
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots1.Description
+          source: Add 1 contract slot.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 58
+      - path: mCoordinate
+        value:
+          X: 20
+          Y: 6
+      - path: mParentTask
+        value: 0
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 1
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverPoolSlotUnlock.BP_DeliverPoolSlotUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+  - id: Task_Reborn_DeliverySlots2
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots2.Name
+          source: Contract Slots +2
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots2.Description
+          source: Add 2 contract slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 57
+      - path: mCoordinate
+        value:
+          X: 21
+          Y: 6
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 3
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverPoolSlotUnlock.BP_DeliverPoolSlotUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+  - id: Task_Reborn_DeliverySlots3
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots3.Name
+          source: Contract Slots +3
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots3.Description
+          source: Add 3 contract slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 56
+      - path: mCoordinate
+        value:
+          X: 22
+          Y: 6
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 5
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverPoolSlotUnlock.BP_DeliverPoolSlotUnlock_C
+            properties:
+              - path: mAmount
+                value: 1
+  - id: Task_Reborn_DeliverySlots5
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      - path: mName
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots5.Name
+          source: Contract Slots +5
+      - path: mDescription
+        value:
+          ns: FaxitReborn
+          key: Task_Reborn_DeliverySlots5.Description
+          source: Add 5 contract slots.
+      - path: mIcon
+        value: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      - path: mPriority
+        value: 55
+      - path: mCoordinate
+        value:
+          X: 23
+          Y: 6
+      - path: mParentTask
+        value: 2
+      - path: mCosts
+        value:
+          - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+            Amount: 7
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          - path: mSchematics
+            value:
+              - /Game/FactoryGame/Schematics/Progression/Schematic_3-4.Schematic_3-4_C
+          - path: mRequireAllSchematicsToBePurchased
+            value: true
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          - path: mRequiredCompletion
+            value: 1
+        unlocks:
+          - class: /KPrivateCodeLib/Unlocks/BP_DeliverPoolSlotUnlock.BP_DeliverPoolSlotUnlock_C
+            properties:
+              - path: mAmount
+                value: 2

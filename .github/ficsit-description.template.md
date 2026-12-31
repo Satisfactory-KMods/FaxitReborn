@@ -63,64 +63,22 @@
 
 ---
 
-Faxit Reborn adds standalone Faxit network logistics for players who do not use SatisfactoryPlus.
+FaxIt Reborn adds standalone network logistics to Satisfactory. Use a Nexus, cables, and ports to move items, liquids, and gases around your factory.
 
-Build a connected network to move items, fluids, and gases. Delivery tasks unlock faster transfers,
-more capacity, and repeatable rewards as you progress.
+### Get started
 
----
+1. Complete **Basic Steel Production** at Tier 3 and research **Quartz Crystals** in the MAM.
+2. Open Delivery in the MAM and complete **FaxIt Foundation** with steel parts and Modular Frames.
+3. Craft the FaxIt parts you just unlocked and connect your first Nexus. Add server racks and blades as your storage needs grow.
+4. Unlock the **Delivery Uplink** at Tier 5 to supply orders from your network.
 
-<table width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#e8a202;padding:6px 14px;border-radius:6px 6px 0 0;border:none"><strong style="color:#1a1a2e;font-size:18px">Compatibility</strong></td></tr></table>
+### Deliveries and upgrades
 
-**Faxit Reborn does not work with SatisfactoryPlus.**
+The FaxIt and Alien tabs and four progression phases award KMods points. Every 1,000 points earns one KMods Coupon. Three contracts can be completed ten times each, and seven supply and research orders can be repeated indefinitely.
 
-Install either SatisfactoryPlus or Faxit Reborn. Do not install both in the same mod profile.
+Spend coupons in the **Upgrade Shop** on networks, bytes, transfer and delivery speed, queue size, and delivery slots. Each row is independent. A new network starts with a 200-byte limit and can reach 6,500 bytes with upgrades.
 
-<table width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#e8a202;padding:6px 14px;border-radius:6px 6px 0 0;border:none"><strong style="color:#1a1a2e;font-size:18px">Included systems</strong></td></tr></table>
-
-- Faxit network buildings.
-- Item, fluid, and gas transport.
-- Capacity and transfer-speed upgrades.
-- Delivery tasks and repeatable rewards.
-
-<table width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#e8a202;padding:6px 14px;border-radius:6px 6px 0 0;border:none"><strong style="color:#1a1a2e;font-size:18px">Delivery tasks</strong></td></tr></table>
-
-Delivery tasks form Faxit Reborn's progression tree. Queue a task and ship the requested parts to
-earn rewards or unlock more Faxit buildings, capacity, and transfer speed.
-
-### Where to find the tree
-
-Open the M.A.M. used for hard drives and alien research. The Faxit delivery tree appears beside the
-vanilla research trees.
-
-### Unlock requirements
-
-| Step                                 | Requirement                                                                 |
-| ------------------------------------ | --------------------------------------------------------------------------- |
-| The tree appears in the M.A.M.       | **Tier 1: Field Research**, the milestone that gives you the M.A.M. itself  |
-| First task, _Faxit Steel Foundation_ | **Tier 3: Basic Steel Production**                                          |
-| Everything after that                | Gated by the tree itself, not by vanilla tiers                              |
-
-The empty tree appears with the M.A.M. Its first task becomes available when you reach steel in Tier 3.
-
-### How deliveries work
-
-- Queue a task in the tree, then ship it what it asks for.
-- Small amounts can be handed in by hand.
-- The delivery building, unlocked by the **Automated Delivery** task, pulls parts from the network.
-  It respects the Storage Nexus reserve percentage and leaves reserved stock in place.
-- Repeatable tasks on the deeper branches run up to 50 times. Each run asks for more and awards
-  Somersloops or Mercer Spheres.
-- Later branches accept fluids and gases. The Delivery building must handle them because players
-  cannot carry raw fluids by hand.
-
-<table width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#e8a202;padding:6px 14px;border-radius:6px 6px 0 0;border:none"><strong style="color:#1a1a2e;font-size:18px">Getting started</strong></td></tr></table>
-
-Install Faxit Reborn through Satisfactory Mod Manager. It installs required dependencies automatically.
-
-Build a **FaxIt Storage Nexus** and connect it with Faxit Cable. Add a **FaxIt Solid Scanner** and
-**FaxIt Solid Copier** to move parts into and out of the network, then open the M.A.M. and begin the
-delivery tree.
+Install through Satisfactory Mod Manager. The FaxIt Reborn pack is disabled when SatisfactoryPlus is installed.
 
 <table width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#e8a202;padding:6px 14px;border-radius:6px 6px 0 0;border:none"><strong style="color:#1a1a2e;font-size:18px">Multiplayer</strong></td></tr></table>
 

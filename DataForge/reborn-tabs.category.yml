@@ -1,0 +1,51 @@
+type: category
+categories:
+  - id: Category_FaxIt
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_FaxIt.Name
+      source: FaxIt
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Faxit_Emblem.TXUI_MIcon_Faxit_Emblem
+  - id: Category_Alien
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_Alien.Name
+      source: Alien
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Portal.TXUI_MIcon_Portal
+  - id: Category_UpgradeShop
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_UpgradeShop.Name
+      source: Upgrade Shop
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Cogwheel.TXUI_MIcon_Cogwheel
+  - id: Category_Tier3To4
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_Tier3To4.Name
+      source: Tier 3 to 4
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Crate.TXUI_MIcon_Crate
+  - id: Category_Tier5To6
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_Tier5To6.Name
+      source: Tier 5 to 6
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Crate.TXUI_MIcon_Crate
+  - id: Category_Tier7To8
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_Tier7To8.Name
+      source: Tier 7 to 8
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Crate.TXUI_MIcon_Crate
+  - id: Category_Tier9
+    categoryType: delivery
+    name:
+      ns: FaxitReborn
+      key: Category_Tier9.Name
+      source: Tier 9
+    icon: /KUI/Assets/Icon/TXUI_MIcon_Crate.TXUI_MIcon_Crate
